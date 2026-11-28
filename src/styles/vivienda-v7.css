@@ -24,3 +24,7 @@ body .replica-item p,body .timeline-content p{color:rgba(255,255,255,.72)}
 body .timeline-year{color:rgba(255,255,255,.65)}
 body .donar-cta{background:var(--rojo-fondo)}
 body .donar-cta .btn-primary{color:var(--rojo-texto)}
+
+/* Doc 27/11: "De experiencia local a propuesta colectiva" se veía grande porque la regla de los párrafos
+   (.replica-header p) también le pegaba a la volanta. Vuelve al tamaño del resto de las volantas. */
+body .replica-header .section-eyebrow{font-size:.68rem;line-height:normal;margin-top:0;margin-bottom:1rem}
