@@ -31,9 +31,9 @@ export const sustentabilidad = {
       eyebrow: 'Comunidad y vínculos',
       title: ['La sustentabilidad', 'habita en los vínculos'],
       prose: [
-        'Para nosotras, construir comunidad implica crear espacios y prácticas que favorezcan el encuentro, el cuidado y la participación colectiva: huertas compartidas, fogones comunes y decisiones tomadas en asamblea. También buscamos fortalecer redes con productores locales, universidades y organizaciones vecinas, para que los saberes, los recursos y las oportunidades circulen y permanezcan en el territorio.',
-        'Esta mirada se inspira en la <strong>Permacultura Social</strong>, que propone pensar la regeneración desde el cuidado de la Tierra, de las personas y de los vínculos que construimos. Nos invita a repensar cómo habitamos, nos organizamos y tomamos decisiones, desde lo cotidiano hasta la construcción de comunidades y redes.',
-        'Desde esta perspectiva nacieron nuestras primeras experiencias de apicultura, cultivo de gírgolas y producción de plantas nativas: espacios de aprendizaje colectivo y de acercamiento a los ciclos de la naturaleza. Son parte de una forma de habitar basada en la cooperación, el respeto por el territorio y la construcción de una cultura regenerativa.',
+        'Construir comunidad implica generar espacios de encuentro, cuidado y participación colectiva: huertas compartidas, fogones y decisiones en asamblea. También buscamos fortalecer redes con productores locales, universidades y organizaciones vecinas, para compartir saberes y recursos.',
+        'Nos inspira la <strong>Permacultura Social</strong>, que propone regenerar desde el cuidado de la Tierra, las personas y los vínculos, invitándonos a repensar cómo habitamos y nos organizamos.',
+        'Desde esta mirada nacieron nuestras experiencias de apicultura, cultivo de gírgolas y producción de plantas nativas: espacios de aprendizaje colectivo y conexión con los ciclos de la naturaleza, que expresan nuestra apuesta por la cooperación y una cultura regenerativa.',
       ],
       ods: [
         { n: 'ODS 15 — Vida de ecosistemas terrestres', p: 'La <strong>reproducción de plantas nativas patagónicas</strong>, el apiario en territorio de la Comunidad Mapuche Tambo Báez y el enfoque de permacultura protegen activamente la biodiversidad del ecosistema.' },
@@ -88,9 +88,9 @@ export const sustentabilidad = {
       eyebrow: 'Community and bonds',
       title: ['Sustainability lives', 'in our bonds'],
       prose: [
-        'For us, building community means creating spaces and practices that encourage gathering, care and collective participation: shared gardens, common fire pits and decisions made in assembly. We also seek to strengthen networks with local producers, universities and neighboring organizations, so that knowledge, resources and opportunities circulate and stay in the territory.',
-        'This approach is inspired by <strong>Social Permaculture</strong>, which frames regeneration around care for the Earth, care for people and care for the bonds we build. It invites us to rethink how we live, organize and make decisions, from everyday life to building communities and networks.',
-        'This is where our first experiences in beekeeping, oyster mushroom cultivation and native plant production were born: spaces for collective learning and for connecting with nature’s cycles. They are part of a way of living based on cooperation, respect for the territory and building a regenerative culture.',
+        'Building community means creating spaces for gathering, care and collective participation: shared gardens, fire circles and decisions made in assembly. We also seek to strengthen networks with local producers, universities and neighboring organizations to share knowledge and resources.',
+        'We are inspired by <strong>Social Permaculture</strong>, which proposes regenerating through care for the Earth, for people and for our bonds, inviting us to rethink how we live and organize ourselves.',
+        'This is where our experiences in beekeeping, oyster mushroom cultivation and native plant production were born: spaces for collective learning and connection with nature’s cycles that express our commitment to cooperation and a regenerative culture.',
       ],
       ods: [
         { n: 'SDG 15 — Life on land', p: '<strong>Propagating native Patagonian plants</strong>, the apiary on Tambo Báez Mapuche Community land and our permaculture approach actively protect the ecosystem’s biodiversity.' },
