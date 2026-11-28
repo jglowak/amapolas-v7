@@ -8,3 +8,10 @@ body .contexto-inst .eyebrow{color:var(--rojo-texto)}
 body .vinculo-card p{color:rgba(36,37,46,.75)}
 body .donar-cta{background:var(--rojo-fondo)}
 body .donar-cta .btn-primary{color:var(--rojo-texto)}
+
+/* Doc 27/11: el título del hero en 3 líneas ("Construimos futuro / desde el reconocimiento / y el respeto");
+   con la letra anterior "desde el reconocimiento" se partía en dos. */
+.hero-body{max-width:900px}
+.hero-title{font-size:clamp(2.2rem,4.4vw,4.6rem)}
+@media(max-width:640px){.hero-title{font-size:7.2vw}}
+@media(max-width:340px){.hero-title{font-size:6.8vw}}
