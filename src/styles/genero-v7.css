@@ -9,3 +9,5 @@ body .cifra-desc{color:rgba(36,37,46,.78)}
 body .cifras-sources,body .cifras-sources a{color:rgba(36,37,46,.72)}
 body .donar-cta{background:var(--rojo-fondo)}
 body .donar-cta .btn-primary{color:var(--rojo-texto)}
+/* Cierre de Género (doc 27/11): frase en itálica debajo del título */
+body .donar-cta-text .donar-lead{font-size:1.15rem;color:#fff;margin:-.4rem 0 .9rem}
