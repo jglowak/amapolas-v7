@@ -117,7 +117,6 @@ export const nosotras = {
       body: 'Cada aporte nos ayuda a avanzar en la construcción de un proyecto colectivo de hábitat, autonomía y vida comunitaria en la Patagonia.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
 
@@ -222,7 +221,6 @@ export const nosotras = {
       body: 'Every contribution helps us move forward with a collective project of habitat, autonomy and community life in Patagonia.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

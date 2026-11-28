@@ -55,7 +55,6 @@ export const sustentabilidad = {
       body: 'Tu aporte nos ayuda a sostener y fortalecer nuestros proyectos agroecológicos. Sumate a sostener estos proyectos, cuidar y regenerar el territorio junto a nosotras.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -113,7 +112,6 @@ export const sustentabilidad = {
       body: 'Your contribution helps us sustain and strengthen our agroecological projects. Join us in sustaining these projects and in caring for and regenerating the territory.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

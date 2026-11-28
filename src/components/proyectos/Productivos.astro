@@ -34,7 +34,7 @@ const lbs = ['api', 'plantas', 'hongos'];
   <div class="hero-body">
     <div class="hero-breadcrumb" role="navigation" aria-label={lang === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}>
       <a href={L('/')}>{c.hero.home}</a><span>/</span>
-      <a href={L('/proyectos')}>{c.hero.parent}</a><span>/</span>
+      <a href={`${L('/')}#proyectos`}>{c.hero.parent}</a><span>/</span>
       <span style="color:rgba(255,255,255,.6)" aria-current="page">{c.hero.here}</span>
     </div>
     <h1 class="hero-title">{c.hero.title[0]}<br>{c.hero.title[1]}</h1>

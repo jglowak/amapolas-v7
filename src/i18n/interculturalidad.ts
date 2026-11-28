@@ -43,7 +43,6 @@ export const interculturalidad = {
       body: 'Tu apoyo financia proyectos que nacen del vínculo intercultural y respetan la historia del territorio que habitamos.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -89,7 +88,6 @@ export const interculturalidad = {
       body: 'Your support funds projects born from intercultural bonds that respect the history of the territory we inhabit.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

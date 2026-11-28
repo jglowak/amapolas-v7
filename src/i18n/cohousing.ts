@@ -59,7 +59,6 @@ export const cohousing = {
       title: ['Sumate a construir', 'otra forma de habitar'],
       body: 'Tu aporte nos ayuda a seguir desarrollando un modelo de vivienda donde el cuidado, la comunidad y la autonomía sean parte del diseño desde el comienzo.',
       cta: 'Donar ahora →',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -121,7 +120,6 @@ export const cohousing = {
       title: ['Help build another', 'way of living'],
       body: 'Your contribution helps us keep developing a housing model where care, community and autonomy are part of the design from the start.',
       cta: 'Donate now →',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

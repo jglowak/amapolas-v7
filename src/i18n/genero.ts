@@ -39,7 +39,6 @@ export const genero = {
       body: 'Tu aporte se suma al fondo colectivo para adquirir el terreno donde crecerá Amapolas, un barrio pensado por y para mujeres y disidencias.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -81,7 +80,6 @@ export const genero = {
       body: 'Your contribution joins the collective fund to acquire the land where Amapolas will grow, a neighborhood designed by and for women and gender-diverse people.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;
