@@ -16,7 +16,7 @@ export const site = {
 
   // TODO: URLs de ejemplo
   social: {
-    whatsapp: 'https://wa.me/5492940000000',
+    whatsapp: 'https://wa.me/5491136532678',
     linkedin: 'https://www.linkedin.com/company/amapolas-cooperativa',
     instagram: 'https://www.instagram.com/amapolas.cooperativa',
     facebook: 'https://www.facebook.com/amapolas.cooperativa',

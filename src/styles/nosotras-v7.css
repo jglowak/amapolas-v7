@@ -38,3 +38,13 @@ body .ejes-header p[style]{color:rgba(36,37,46,.78)!important}
 body .hero{background:#c4472c}
 body .hero::before{background:linear-gradient(180deg,rgba(196,71,44,.35) 0%,rgba(196,71,44,.75) 55%,#c4472c 100%),radial-gradient(ellipse at 75% 30%,rgba(255,255,255,.06) 0%,transparent 55%)}
 body .hero .hero-breadcrumb,body .hero .hero-breadcrumb a,body .hero .hero-breadcrumb span,body .hero .hero-subtitle{color:#fff}
+
+/* Doc 27/11 */
+/* Socias: el texto va debajo del título (antes quedaba a la derecha, "perdido arriba") */
+.socias-head{grid-template-columns:1fr;gap:1.5rem;align-items:start}
+.socias-head-text{max-width:760px}
+.socias-head-text p{max-width:none}
+/* Cita de misión sin negrita */
+.mision-text{font-weight:400}
+/* Cierre: frase en itálica debajo del título */
+body .donar-cta-text .donar-lead{font-size:1.15rem;color:#fff;margin:-.4rem 0 .9rem}

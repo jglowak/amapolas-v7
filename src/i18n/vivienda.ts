@@ -12,7 +12,7 @@ export const vivienda = {
       subtitle: 'Un barrio cooperativo con perspectiva feminista, diseñado desde el cuidado, la sustentabilidad y la vida comunitaria.',
       missing: 'Imagen pendiente: /proyectos/vivienda.jpeg',
     },
-    resumen: {
+    cohousing: {
       eyebrow: 'El proyecto',
       title: ['La vivienda como', 'derecho colectivo'],
       prose: [
@@ -21,20 +21,6 @@ export const vivienda = {
         'El modelo se basa en la autogestión horizontal: cada decisión se toma en asamblea.',
         'Nuestro objetivo también es convertirnos en referentas locales y regionales en materia de vivienda cooperativa feminista y sustentable: un barrio que demuestre que otras formas de construir son posibles, para que nuestro modelo pueda trasladarse a otros territorios.',
       ],
-      datos: [
-        ['Estado actual', 'En desarrollo', true],
-        ['Año de inicio', '2022'],
-        ['Matrícula INAES', '#63884'],
-        ['Ubicación', 'Bariloche, Río Negro, Patagonia Argentina'],
-        ['Conducción', '100% femenina'],
-        ['Enfoque constructivo', 'Bioconstrucción · Diseño bioclimático · Materiales naturales'],
-        ['Diseño arquitectónico', 'Arq. Mariana Enet — Diseño participativo del hábitat · UNAM México'],
-      ],
-    },
-    cohousing: {
-      eyebrow: '¿Qué es el cohousing?',
-      title: ['Un modelo de vivienda', 'que ya existe en el mundo'],
-      prose: 'Para visitantes que llegan sin ese contexto: el cohousing es un modelo de vivienda comunitaria donde cada familia tiene su unidad privada, pero comparte espacios y servicios con el resto del grupo. No es una comuna ni una casa colectiva: es una forma de habitar que combina privacidad individual con vida comunitaria deliberada.',
       def: '<strong>Cómo lo implementa Amapolas:</strong> el Barrio Amapolas aplica el modelo de cohousing con perspectiva feminista. Cada socia tendrá su vivienda propia, y el barrio contará con espacios de cuidado, producción y encuentro diseñados como infraestructura —no como agregados opcionales—, desde la primera etapa de diseño participativo.',
       feats: [
         ['Unidades privadas', 'Cada socia tiene su vivienda propia. Privacidad garantizada como derecho.'],
@@ -70,26 +56,12 @@ export const vivienda = {
         ['Justicia territorial', 'El proyecto reconoce la preexistencia mapuche y busca insertarse en las redes locales del territorio con respeto y diálogo horizontal.'],
       ],
     },
-    estado: {
-      eyebrow: 'Dónde estamos',
-      title: ['Estado actual', 'del proyecto'],
-      desc: 'Somos honestas sobre el camino recorrido y el que falta. Cada paso es colectivo y transparente.',
-      items: [
-        { dot: 'done', h: 'Constitución de la cooperativa', p: 'Obtención de matrícula INAES N°63884. Tres asambleas generales realizadas con balances aprobados.', y: '2022' },
-        { dot: 'done', h: 'Diseño participativo del hábitat', p: 'Participación en el Diplomado UNAM con beca. Vínculo con Arq. Mariana Enet. Charla abierta sobre Hábitat, Género y Sustentabilidad en el Centro Municipal de Arte.', y: '2023 — 2024' },
-        { dot: 'done', h: 'Red internacional TEC IN HAB', p: 'Organización del primer encuentro internacional autogestionario de diseño participativo, declarado de interés por el Concejo Deliberante de Bariloche.', y: '2024' },
-        { dot: 'active', h: 'Proyectos agroecológicos', p: 'Apicultura, cultivo de gírgolas y producción de plantas nativas avanzan en distintas etapas. Cada iniciativa fortalece saberes, vínculos y prácticas de cuidado del territorio.', y: 'En consolidación' },
-        { dot: 'active', h: 'Gestión de terreno y financiamiento', p: 'Búsqueda activa de terreno en Bariloche. Campaña de donaciones activa en Donorbox. Postulaciones a fondos nacionales e internacionales.', y: 'En curso' },
-        { dot: 'pending', h: 'Inicio de construcción', p: 'Primera etapa constructiva cuando se concrete el terreno y el financiamiento necesario.', y: 'A definir' },
-      ],
-    },
     donar: {
       eyebrow: 'Apoyá este proyecto',
       title: ['Tu aporte acerca', 'el barrio a la realidad'],
       body: 'Cada donación contribuye al desarrollo del proyecto, fortaleciendo su planificación, organización y las iniciativas que lo hacen posible.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -104,7 +76,7 @@ export const vivienda = {
       subtitle: 'A cooperative neighborhood with a feminist perspective, designed around care, sustainability and community life.',
       missing: 'Image pending: /proyectos/vivienda.jpeg',
     },
-    resumen: {
+    cohousing: {
       eyebrow: 'The project',
       title: ['Housing as a', 'collective right'],
       prose: [
@@ -113,20 +85,6 @@ export const vivienda = {
         'The model is based on horizontal self-management: every decision is made in assembly.',
         'We also aim to become a local and regional reference in feminist, sustainable cooperative housing: a neighborhood that shows other ways of building are possible, so that our model can be carried to other territories.',
       ],
-      datos: [
-        ['Current status', 'In development', true],
-        ['Started', '2022'],
-        ['INAES registration', '#63884'],
-        ['Location', 'Bariloche, Río Negro, Argentine Patagonia'],
-        ['Leadership', '100% women-led'],
-        ['Building approach', 'Natural building · Bioclimatic design · Natural materials'],
-        ['Architectural design', 'Arch. Mariana Enet — Participatory habitat design · UNAM Mexico'],
-      ],
-    },
-    cohousing: {
-      eyebrow: 'What is cohousing?',
-      title: ['A housing model', 'that already exists worldwide'],
-      prose: 'For visitors new to the idea: cohousing is a community housing model in which each household has its own private unit but shares spaces and services with the rest of the group. It is not a commune or a shared house: it is a way of living that combines individual privacy with intentional community life.',
       def: '<strong>How Amapolas applies it:</strong> Barrio Amapolas applies cohousing with a feminist perspective. Each member will have her own home, and the neighborhood will have spaces for care, production and gathering designed as infrastructure —not optional extras— from the first stage of participatory design.',
       feats: [
         ['Private units', 'Each member has her own home. Privacy guaranteed as a right.'],
@@ -162,26 +120,12 @@ export const vivienda = {
         ['Territorial justice', 'The project recognizes Mapuche pre-existence and seeks to join local networks with respect and horizontal dialogue.'],
       ],
     },
-    estado: {
-      eyebrow: 'Where we are',
-      title: ['Current project', 'status'],
-      desc: 'We are honest about the road traveled and the road ahead. Every step is collective and transparent.',
-      items: [
-        { dot: 'done', h: 'Founding the cooperative', p: 'INAES registration No. 63884. Three general assemblies held with approved financial statements.', y: '2022' },
-        { dot: 'done', h: 'Participatory habitat design', p: 'UNAM diploma on a scholarship. Collaboration with architect Mariana Enet. Open talk on Habitat, Gender and Sustainability at the Municipal Arts Center.', y: '2023 — 2024' },
-        { dot: 'done', h: 'TEC IN HAB international network', p: 'Organization of the first self-organized international gathering on participatory design, declared of interest by the Bariloche City Council.', y: '2024' },
-        { dot: 'active', h: 'Agroecological projects', p: 'Beekeeping, oyster mushroom cultivation and native plant production are moving forward at different stages. Each initiative strengthens knowledge, bonds and practices of caring for the territory.', y: 'Consolidating' },
-        { dot: 'active', h: 'Land and funding', p: 'Active search for land in Bariloche. Donation campaign open on Donorbox. Applications to national and international funds.', y: 'In progress' },
-        { dot: 'pending', h: 'Start of construction', p: 'First building stage once the land and the necessary funding are secured.', y: 'To be defined' },
-      ],
-    },
     donar: {
       eyebrow: 'Support this project',
       title: ['Your support brings', 'the neighborhood closer'],
       body: 'Every donation contributes to the project’s development, strengthening its planning, organization and the initiatives that make it possible.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

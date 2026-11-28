@@ -52,8 +52,8 @@ export const donar2 = {
       title: 'Una cooperativa real, con cuentas claras',
       items: [
         ['Formalmente constituida', 'Cooperativa de Vivienda Amapolas Ltda., Matrícula Nacional INAES N°63884, desde 2022.'],
-        ['Cuentas aprobadas', 'Celebramos asambleas ordinarias donde se presentan y aprueban los balances y se eligen autoridades.'],
-        ['Respaldo internacional', 'Recibimos tres ciclos consecutivos de financiamiento internacional (2023, 2024 y 2025).'],
+        ['Cuentas aprobadas', 'Todos los ingresos y egresos se registran y se rinden en la Asamblea General Ordinaria anual. Balances aprobados por las socias y presentados ante INAES cada ejercicio.'],
+        ['Respaldo internacional', 'Hemos recibido becas de formación y financiamiento internacional para diversos proyectos, de diferentes fundaciones y organizaciones, entre ellas, ONU Mujeres.'],
         ['En red', 'Integramos la Coalición Internacional para el Hábitat (HIC-AL) y la red latinoamericana TEC IN HAB.'],
       ],
       balance: 'Pedir balance e información financiera',
@@ -127,8 +127,8 @@ export const donar2 = {
       title: 'A real cooperative with clear accounts',
       items: [
         ['Formally registered', 'Cooperativa de Vivienda Amapolas Ltda., INAES registration No. 63884, since 2022.'],
-        ['Approved accounts', 'We hold ordinary general assemblies where financial statements are presented and approved and officers are elected.'],
-        ['International support', 'We have received three consecutive cycles of international funding (2023, 2024 and 2025).'],
+        ['Approved accounts', 'All income and expenses are recorded and reported at the annual Ordinary General Assembly. Financial statements are approved by the members and filed with INAES every fiscal year.'],
+        ['International support', 'We have received training grants and international funding for various projects from different foundations and organizations, including UN Women.'],
         ['Part of networks', 'We are members of Habitat International Coalition (HIC-AL) and the Latin American TEC IN HAB network.'],
       ],
       balance: 'Request financial statements',

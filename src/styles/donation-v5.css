@@ -65,3 +65,5 @@
   .dn-form .d2-card{padding-left:.75rem;padding-right:.75rem}
 }
 @media(max-width:340px){.donation-section.donation-section--full .donation-widget{padding-left:0;padding-right:0}.dn-form .d2-card{padding-left:0;padding-right:0}}
+/* Texto sobre aportes mensuales, debajo de "Elegí el monto…" (doc 27/11): mismo estilo que el cuerpo */
+.donation-section.donation-section--full .donation-monthly{margin-top:.6rem;font-size:1rem;line-height:1.8;max-width:520px;color:var(--azul);font-weight:500}

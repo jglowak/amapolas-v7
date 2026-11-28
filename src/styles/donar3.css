@@ -83,3 +83,5 @@ button.d3-link{background:none;border:none;border-bottom:1.5px solid var(--rojo)
 @media(max-width:400px){.d3-top{padding-left:.5rem;padding-right:.5rem}.d3-head{padding:0 .5rem}.d3-form .d2-card{padding-left:.75rem;padding-right:.75rem}}
 /* /donar en pantallas de hasta 340 px: el formulario va de borde a borde (ver donation-form.css) */
 @media(max-width:340px){.d3-top{padding-left:0;padding-right:0}.d3-head{padding:0 1rem}.d3-form .d2-card{padding-left:0;padding-right:0}}
+/* "Elegí el monto…" + texto de aportes mensuales (doc 27/11) */
+.d3-monthly{margin-top:.6rem}

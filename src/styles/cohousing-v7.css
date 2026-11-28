@@ -15,3 +15,10 @@ body .cuidado-section .ods-num[style]{color:var(--rojo-claro)!important}
 body .cf-head p[style]{color:rgba(36,37,46,.78)!important}
 body .quote-section{background:var(--rojo-fondo)}
 body .quote-section .quote-attr{color:#fff}
+
+/* Doc 27/11 */
+/* "Lo que nos diferencia": la regla de los párrafos (.cuidado-text p) agrandaba también la volanta */
+body .cuidado-text .section-eyebrow{font-size:.68rem;line-height:normal;margin-bottom:1rem}
+/* Foto del bloque Cohousing con el alto de la columna de texto, como en Hábitat sustentable */
+.eje-photo-alta{aspect-ratio:auto;align-self:stretch;min-height:420px}
+@media(max-width:1100px){.eje-photo-alta{aspect-ratio:4/3;min-height:0}}

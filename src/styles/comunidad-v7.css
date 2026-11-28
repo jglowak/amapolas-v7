@@ -45,3 +45,6 @@ body .inst-recurso-text .label{color:rgba(36,37,46,.68)}
 body .section-eyebrow[style*="--rojo"],body .donantes-placeholder a[style]{color:var(--rojo-texto)!important}
 body .inst-form-card>p[style],body .donantes-intro p[style]{color:rgba(36,37,46,.75)!important}
 body .inst-form-card .form-label{color:rgba(36,37,46,.75)}
+
+/* Doc 27/11: sin el muro de donantes, el texto de la sección no necesita margen inferior */
+.donantes-intro{margin-bottom:0}

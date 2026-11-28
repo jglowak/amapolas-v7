@@ -1,6 +1,6 @@
 // Textos de /proyectos/productivos (Proyectos agroecológicos). ES: docs/correcciones.md + v5; EN: borrador.
 type Dato = [string, string, string?];
-type Tl = { dot: string; h: string; p: string; y: string };
+type Tl = { dot: string; h: string; p: string; y?: string };
 
 const es = {
   meta: {
@@ -10,17 +10,15 @@ const es = {
   },
   hero: {
     home: 'Inicio', parent: 'Proyectos', here: 'Proyectos agroecológicos',
-    title: ['Producir en armonía', 'con el territorio'],
-    subtitle: 'Tres iniciativas que transforman la forma de producir: sin agroquímicos, cuidando la naturaleza, fortaleciendo las comunidades y generando desarrollo local.',
+    title: ['En armonía', 'con el territorio'],
+    subtitle: 'Tres iniciativas que transforman la forma de producir: sin agroquímicos, cuidando la naturaleza y fortaleciendo las comunidades.',
     missing: 'Imagen pendiente: /proyectos/productivos_hero.jpg',
   },
   zoom: 'Ampliar', clickNote: 'Click para ampliar', pending: 'foto pendiente', close: 'Cerrar', prev: 'Anterior', next: 'Siguiente',
   api: {
-    tag: 'Proyecto agroecológico · Economía regenerativa', title: 'Apiario Colectivo',
+    tag: 'Proyecto agroecológico', title: 'Apiario Colectivo',
     eyebrow: 'Una experiencia en territorio',
-    h2: ['Miel patagónica,', 'biodiversidad que se cultiva'],
     prose: [
-      'Veintitrés kilos de miel en la primera cosecha. Un número pequeño con un significado enorme.',
       'El apiario está alojado en territorio de una comunidad mapuche, producto de una alianza en donde cada parte aporta: la comunidad, el espacio y el vínculo con el territorio; Amapolas, el trabajo, la formación y la gestión. Las abejas, mientras tanto, <strong>polinizan el bosque patagónico</strong> y contribuyen a fortalecer su biodiversidad nativa.',
       'Cada tarro de miel Amapolas es producción sin agroquímicos, con manejo agroecológico y respeto por los ciclos naturales. <strong>Una forma de producir que acompaña y protege la vida del bosque.</strong>',
     ],
@@ -36,17 +34,18 @@ const es = {
     ] as Dato[],
     galeriaTitle: 'Imágenes del apiario',
     galeria: ['Apiario Colectivo', 'Colmenas en el bosque', 'Trabajo con colmenas'],
+    objPhoto: 'Apiario · foto pendiente',
     objEyebrow: 'Para qué lo hacemos', objTitle: 'Más que producir miel',
     objetivos: [
       ['Biodiversidad', 'Las abejas son indicadoras de ambientes saludables y contribuyen a la polinización de especies nativas del bosque patagónico.'],
       ['Comunidad y territorio', 'Fortalecemos lazos con la Comunidad Mapuche Tambo Báez a través del trabajo colectivo en el territorio.'],
-      ['Nuestra cosecha', 'El primer ingreso productivo propio: 23 kg de miel en 2026. Una fuente de ingresos sustentable para las socias.'],
+      ['Nuestra cosecha', 'El primer ingreso productivo propio: 23 kg de miel en 2026.'],
       ['Educación ambiental', 'Aprender a interpretar el clima y revalorizar el vínculo entre las personas y la naturaleza patagónica.'],
     ],
   },
   plantas: {
     tag: 'Proyecto agroecológico', title: 'Plantas Nativas',
-    eyebrow: 'Narrativa de impacto',
+    eyebrow: 'Impacto ambiental',
     h2: ['Raíces patagónicas,', 'diversidad que florece'],
     prose: [
       'Trabajar con especies nativas patagónicas significa recuperar la relación de las personas con el ecosistema que habitan, sin depender de semillas comerciales ni de cadenas externas de distribución.',
@@ -68,7 +67,7 @@ const es = {
     estado: ['"Nativas Activas", programa financiado por ONU Mujeres, dictado por UTT Patagonia y Cooperativa Amapolas.', 'Capacitación en producción de plantas nativas con perspectiva de género e interculturalidad dirigida a mujeres y disidencias de la Patagonia.'],
   },
   hongos: {
-    tag: 'Proyecto agroecológico · Economía regenerativa · Potencia en escala', title: 'Hongos Comestibles',
+    tag: 'Proyecto agroecológico', title: 'Hongos Comestibles',
     eyebrow: 'Alimento con identidad',
     h2: ['Del bosque a la mesa,', 'saberes del territorio'],
     prose: [
@@ -81,7 +80,6 @@ const es = {
     ],
     datos: [
       ['Estado', 'Activo — 2ª etapa', 'estado'],
-      ['Nota sobre cosechas', 'Las cosechas iniciales fueron pequeñas. Se está analizando y mejorando en 2ª inoculación.', 'atencion'],
       ['Especie', 'Gírgolas (Pleurotus ostreatus)'],
       ['Infraestructura', 'Cobertizo + riego automático instalado'],
       ['Financiamiento', 'Financiamiento internacional'],
@@ -96,11 +94,10 @@ const es = {
     ],
     estadoEyebrow: 'Dónde estamos', estadoTitle: 'Estado actual',
     timeline: [
-      { dot: 'done', h: 'Construcción del cobertizo', p: 'Construcción de un espacio apto para el cultivo en el territorio de Tambo Báez.', y: '2024' },
-      { dot: 'done', h: 'Sistema de riego automático', p: 'Instalación de infraestructura para mantener condiciones óptimas de humedad.', y: '2024' },
-      { dot: 'done', h: 'Primera inoculación y cosechas iniciales', p: 'Primera etapa realizada. Cosechas pequeñas — se está analizando la situación y posibles mejoras.', y: '2024 — 2025' },
-      { dot: 'active', h: 'Segunda etapa de inoculación', p: 'En curso con incorporación de nuevos sustratos y ajuste de condiciones en base a la primera etapa.', y: '2025 — en curso' },
-      { dot: 'pending', h: 'Escalado de la producción', p: 'Una vez consolidadas las mejoras, ampliar la producción y explorar canales de comercialización regional.', y: 'A definir' },
+      { dot: 'done', h: 'Construcción del cobertizo', p: 'Construcción de un espacio apto para el cultivo en el territorio de Tambo Báez.' },
+      { dot: 'done', h: 'Sistema de riego automático', p: 'Instalación de infraestructura para mantener condiciones óptimas de humedad.' },
+      { dot: 'done', h: 'Primera inoculación y cosechas iniciales', p: 'Primera etapa realizada. Cosechas pequeñas — se está analizando la situación y posibles mejoras.' },
+      { dot: 'active', h: 'Segunda etapa de inoculación', p: 'En curso con incorporación de nuevos sustratos y ajuste de condiciones en base a la primera etapa.' },
     ] as Tl[],
   },
   donar: {
@@ -108,6 +105,7 @@ const es = {
     title: ['Tres proyectos,', 'una misma raíz'],
     body: 'Tres experiencias que articulan tierra, biodiversidad, aprendizaje y comunidad.',
     cta: 'Donar ahora →',
+    other: 'Otras formas de colaborar',
   },
 };
 
@@ -119,17 +117,15 @@ const en: typeof es = {
   },
   hero: {
     home: 'Home', parent: 'Projects', here: 'Agroecological projects',
-    title: ['Producing in harmony', 'with the land'],
-    subtitle: 'Three initiatives that change the way we produce: no agrochemicals, caring for nature, strengthening communities and fostering local development.',
+    title: ['In harmony', 'with the land'],
+    subtitle: 'Three initiatives that change the way we produce: no agrochemicals, caring for nature and strengthening communities.',
     missing: 'Image pending: /proyectos/productivos_hero.jpg',
   },
   zoom: 'Enlarge', clickNote: 'Click to enlarge', pending: 'photo pending', close: 'Close', prev: 'Previous', next: 'Next',
   api: {
-    tag: 'Agroecological project · Regenerative economy', title: 'Collective Apiary',
+    tag: 'Agroecological project', title: 'Collective Apiary',
     eyebrow: 'An experience on the land',
-    h2: ['Patagonian honey,', 'cultivated biodiversity'],
     prose: [
-      'Twenty-three kilos of honey in the first harvest. A small number with an enormous meaning.',
       'The apiary is hosted on the land of a Mapuche community through an alliance in which each party contributes: the community provides the space and the bond with the territory; Amapolas, the work, training and management. Meanwhile, the bees <strong>pollinate the Patagonian forest</strong> and help strengthen its native biodiversity.',
       'Every jar of Amapolas honey is produced without agrochemicals, with agroecological management and respect for natural cycles. <strong>A way of producing that accompanies and protects the life of the forest.</strong>',
     ],
@@ -145,17 +141,18 @@ const en: typeof es = {
     ],
     galeriaTitle: 'Apiary images',
     galeria: ['Collective Apiary', 'Hives in the forest', 'Working with the hives'],
+    objPhoto: 'Apiary · photo pending',
     objEyebrow: 'Why we do it', objTitle: 'More than producing honey',
     objetivos: [
       ['Biodiversity', 'Bees are indicators of healthy environments and help pollinate native species of the Patagonian forest.'],
       ['Community and territory', 'We strengthen ties with the Tambo Báez Mapuche Community through collective work on the land.'],
-      ['Our harvest', 'Our first income from our own production: 23 kg of honey in 2026. A sustainable source of income for members.'],
+      ['Our harvest', 'Our first income from our own production: 23 kg of honey in 2026.'],
       ['Environmental education', 'Learning to read the weather and renewing the bond between people and Patagonian nature.'],
     ],
   },
   plantas: {
     tag: 'Agroecological project', title: 'Native Plants',
-    eyebrow: 'Impact story',
+    eyebrow: 'Environmental impact',
     h2: ['Patagonian roots,', 'diversity in bloom'],
     prose: [
       'Working with native Patagonian species means restoring people’s relationship with the ecosystem they inhabit, without depending on commercial seeds or outside distribution chains.',
@@ -177,7 +174,7 @@ const en: typeof es = {
     estado: ['"Nativas Activas", a program funded by UN Women and taught by UTT Patagonia and the Amapolas Cooperative.', 'Training in native plant production with a gender and intercultural perspective for women and gender-diverse people in Patagonia.'],
   },
   hongos: {
-    tag: 'Agroecological project · Regenerative economy · Potential to scale', title: 'Edible Mushrooms',
+    tag: 'Agroecological project', title: 'Edible Mushrooms',
     eyebrow: 'Food with identity',
     h2: ['From forest to table,', 'knowledge of the land'],
     prose: [
@@ -190,7 +187,6 @@ const en: typeof es = {
     ],
     datos: [
       ['Status', 'Active — 2nd stage', 'estado'],
-      ['Note on harvests', 'Initial harvests were small. We are analyzing and improving in the 2nd inoculation.', 'atencion'],
       ['Species', 'Oyster mushroom (Pleurotus ostreatus)'],
       ['Infrastructure', 'Shed + automatic irrigation installed'],
       ['Funding', 'International funding'],
@@ -205,11 +201,10 @@ const en: typeof es = {
     ],
     estadoEyebrow: 'Where we are', estadoTitle: 'Current status',
     timeline: [
-      { dot: 'done', h: 'Building the shed', p: 'Building a space suitable for cultivation on Tambo Báez land.', y: '2024' },
-      { dot: 'done', h: 'Automatic irrigation system', p: 'Installing infrastructure to keep humidity at optimal levels.', y: '2024' },
-      { dot: 'done', h: 'First inoculation and initial harvests', p: 'First stage completed. Small harvests — we are analyzing the situation and possible improvements.', y: '2024 — 2025' },
-      { dot: 'active', h: 'Second inoculation stage', p: 'Underway with new substrates and conditions adjusted based on the first stage.', y: '2025 — ongoing' },
-      { dot: 'pending', h: 'Scaling up production', p: 'Once improvements are consolidated, expand production and explore regional sales channels.', y: 'To be defined' },
+      { dot: 'done', h: 'Building the shed', p: 'Building a space suitable for cultivation on Tambo Báez land.' },
+      { dot: 'done', h: 'Automatic irrigation system', p: 'Installing infrastructure to keep humidity at optimal levels.' },
+      { dot: 'done', h: 'First inoculation and initial harvests', p: 'First stage completed. Small harvests — we are analyzing the situation and possible improvements.' },
+      { dot: 'active', h: 'Second inoculation stage', p: 'Underway with new substrates and conditions adjusted based on the first stage.' },
     ],
   },
   donar: {
@@ -217,6 +212,7 @@ const en: typeof es = {
     title: ['Three projects,', 'one root'],
     body: 'Three experiences that bring together land, biodiversity, learning and community.',
     cta: 'Donate now →',
+    other: 'Other ways to get involved',
   },
 };
 

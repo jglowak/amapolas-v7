@@ -30,6 +30,7 @@ const years = Object.entries(Object.groupBy(c.timeline.rows, (r) => r.y));
   <div class="hero-body">
     <div class="hero-breadcrumb" role="navigation" aria-label={lang === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}>
       <a href={L('/')}>{c.hero.home}</a><span>/</span>
+      <span>{c.hero.parent}</span><span>/</span>
       <span style="color:rgba(255,255,255,.7)" aria-current="page">{c.hero.here}</span>
     </div>
     <h1 class="hero-title">{c.hero.title}</h1>
@@ -185,13 +186,12 @@ const years = Object.entries(Object.groupBy(c.timeline.rows, (r) => r.y));
 <!-- DONAR CTA -->
 <div class="donar-cta">
   <div class="donar-cta-text reveal">
-    <p class="eyebrow">{c.donar.eyebrow}</p>
     <h2>{c.donar.title[0]}<br>{c.donar.title[1]}</h2>
+    <p class="donar-lead"><em>{c.donar.lead}</em></p>
     <p>{c.donar.body}</p>
   </div>
   <div class="donar-cta-actions reveal">
     <a href={L('/donar')} class="btn-primary">{c.donar.cta}</a>
     <a href={L('/comunidad')} class="btn-outline-white">{c.donar.other}</a>
-    <p class="donar-note">{c.donar.note}</p>
   </div>
 </div>

@@ -33,7 +33,6 @@ export const formacion = {
       body: 'Con tu donación podemos sostener y ampliar nuestros programas de formación y capacitación, creando espacios para aprender y compartir saberes para la transformación social.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -69,7 +68,6 @@ export const formacion = {
       body: 'With your donation we can sustain and expand our training programs, creating spaces to learn and share knowledge for social transformation.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

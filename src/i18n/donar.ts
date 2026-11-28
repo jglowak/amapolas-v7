@@ -16,15 +16,16 @@ export const donar = {
       eyebrow: 'Tu aporte importa',
       title: ['Nuestro barrio', 'necesita su tierra'],
       body: [
-        'Estamos construyendo Amapolas: un barrio cooperativo de viviendas diseñado y gestionado por mujeres y disidencias. Un apiario, cultivo de hongos, producción de plantas nativas para reforestación y una escuela de agroecología con perspectiva de género e interculturalidad. Para hacerlo realidad, necesitamos dar el primer gran paso: adquirir el terreno donde el proyecto podrá crecer.',
-        'Tu aporte se suma a un fondo colectivo destinado a alcanzar ese objetivo y hacer posible un espacio que integre vivienda, comunidad, agroecología y cuidado del territorio.',
+        'Estamos construyendo Amapolas, un barrio cooperativo de viviendas. Para hacerlo realidad, necesitamos dar el primer gran paso: adquirir el terreno.',
+        'Cada aporte nos acerca al territorio que hará posible nuestro barrio.',
       ],
       impacts: [
         ['USD 35', 'Un aporte para sumar a nuestro fondo colectivo.'],
         ['USD 100', 'Un aporte para acercarnos a nuestro territorio.'],
         ['USD 500', 'Un aporte para hacer posible el primer paso de Amapolas.'],
       ],
-      closing: 'Cada aporte cuenta. Cada aporte nos acerca al territorio que hará posible nuestro barrio.',
+      // [frase destacada, texto sobre aportes mensuales] (doc 27/11)
+      closing: ['Elegí el monto que quieras aportar.', 'También podés colaborar todos los meses: los aportes recurrentes nos permiten sostener una campaña de largo plazo y avanzar de manera colectiva hacia la adquisición del terreno.'],
     },
     box: {
       secure: 'Donaciones seguras y trazables · Matrícula INAES N°63884',
@@ -46,15 +47,15 @@ export const donar = {
       eyebrow: 'Your support matters',
       title: ['Our neighborhood', 'needs its land'],
       body: [
-        'We are building Amapolas: a cooperative housing neighborhood designed and run by women and gender-diverse people. An apiary, mushroom cultivation, native plant production for reforestation and an agroecology school with a gender and intercultural perspective. To make it real, we need to take the first big step: acquiring the land where the project can grow.',
-        'Your contribution joins a collective fund dedicated to reaching that goal and making possible a space that brings together housing, community, agroecology and care for the territory.',
+        'We are building Amapolas, a cooperative housing neighborhood. To make it real, we need to take the first big step: acquiring the land.',
+        'Every contribution brings us closer to the land that will make our neighborhood possible.',
       ],
       impacts: [
         ['USD 35', 'A contribution to our collective fund.'],
         ['USD 100', 'A contribution that brings us closer to our land.'],
         ['USD 500', 'A contribution that makes Amapolas’ first step possible.'],
       ],
-      closing: 'Every contribution counts. Every contribution brings us closer to the land that will make our neighborhood possible.',
+      closing: ['Choose the amount you want to give.', 'You can also give every month: recurring donations let us sustain a long-term campaign and move collectively toward acquiring the land.'],
     },
     box: {
       secure: 'Secure, traceable donations · INAES Registration No. 63884',

@@ -22,7 +22,8 @@ const b = c.box;
     <div class="donation-impacts">
       {c.left.impacts.map(([a, t]) => <div class="donation-impact-row"><strong>{a}</strong> {t}</div>)}
     </div>
-    <p class="donation-closing">{c.left.closing}</p>
+    <p class="donation-closing">{c.left.closing[0]}</p>
+    <p class="donation-monthly">{c.left.closing[1]}</p>
   </div>
   <div class="donation-widget">
     <span id="mercadopago" class="sr-only"></span>

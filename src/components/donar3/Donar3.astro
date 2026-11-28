@@ -45,7 +45,8 @@ const bf = c.balance;
     <div class="d3-impacts">
       {left.impacts.map(([a, t]) => <div class="d3-impact"><strong>{a}</strong><span>{t}</span></div>)}
     </div>
-    <p class="d3-closing">{left.closing}</p>
+    <p class="d3-closing">{left.closing[0]}</p>
+    <p class="d3-body d3-monthly">{left.closing[1]}</p>
   </div>
 </section>
 

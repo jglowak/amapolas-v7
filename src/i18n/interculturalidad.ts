@@ -16,7 +16,7 @@ export const interculturalidad = {
       eyebrow: 'Territorio y memoria',
       title: ['Furilofche'],
       prose: ['Bariloche —Furilofche en mapudungún— es hoy una ciudad turística de fama internacional. Su principal industria oculta una historia anterior: durante siglos, estas tierras fueron el territorio libre del pueblo Mapuche.'],
-      ctxEyebrow: 'Marco institucional verificable',
+      ctxEyebrow: 'Marco institucional',
       ctx: 'Bariloche fue reconocida oficialmente como <strong>Municipio Intercultural</strong> el 18 de junio de 2015 mediante la Ordenanza 2641/2015, y es parte de la <strong>Red Argentina de Municipios frente al Cambio Climático (RAMCC)</strong>. El trabajo intercultural de Amapolas se inscribe dentro de este marco institucional y de las políticas municipales de reconocimiento de la diversidad.',
       photo: 'Territorio / paisaje patagónico · foto pendiente',
     },
@@ -43,7 +43,6 @@ export const interculturalidad = {
       body: 'Tu apoyo financia proyectos que nacen del vínculo intercultural y respetan la historia del territorio que habitamos.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · Matrícula INAES N°63884',
     },
   },
   en: {
@@ -62,7 +61,7 @@ export const interculturalidad = {
       eyebrow: 'Territory and memory',
       title: ['Furilofche'],
       prose: ['Bariloche —Furilofche in Mapudungun— is today an internationally renowned tourist city. Its main industry hides an earlier history: for centuries, these lands were the free territory of the Mapuche people.'],
-      ctxEyebrow: 'Verifiable institutional framework',
+      ctxEyebrow: 'Institutional framework',
       ctx: 'Bariloche was officially recognized as an <strong>Intercultural Municipality</strong> on June 18, 2015 through Ordinance 2641/2015, and is part of the <strong>Argentine Network of Municipalities against Climate Change (RAMCC)</strong>. Amapolas’ intercultural work is part of this institutional framework and of municipal policies recognizing diversity.',
       photo: 'Territory / Patagonian landscape · photo pending',
     },
@@ -89,7 +88,6 @@ export const interculturalidad = {
       body: 'Your support funds projects born from intercultural bonds that respect the history of the territory we inhabit.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
-      note: 'Cooperativa de Vivienda Amapolas Ltda. · INAES Registration No. 63884',
     },
   },
 } as const;

@@ -51,7 +51,7 @@ const icons = [
         <p set:html={c.cohousing.def} />
       </div>
     </div>
-    <div class="eje-photo reveal">
+    <div class="eje-photo eje-photo-alta reveal">
       <!-- TODO: /proyectos/vivienda.jpeg no disponible -->
       <div class="eje-photo-placeholder"><span>{c.cohousing.photo}</span></div>
     </div>
@@ -124,6 +124,6 @@ const icons = [
   </div>
   <div class="donar-cta-actions reveal">
     <a href={L('/donar')} class="btn-primary">{c.donar.cta}</a>
-    <p class="donar-note">{c.donar.note}</p>
+    <a href={L('/comunidad')} class="btn-outline-white">{c.donar.other}</a>
   </div>
 </div>

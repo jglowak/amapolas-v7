@@ -12,6 +12,7 @@ const es = {
     description: 'Eventos, capacitaciones, financiamientos y cobertura en medios de la Cooperativa Amapolas desde 2022. Kit de prensa con gacetilla, fotos, logo y dossier, y contacto para periodistas.',
     crumb: 'Acciones y Prensa',
   },
+  chapters: { tag: 'Acciones y Prensa', titles: ['Prensa', 'Kit de Prensa', 'Eventos y Acciones'] },
   hero: {
     home: 'Inicio', here: 'Acciones y Prensa',
     title: ['Acciones', 'y Prensa'],
@@ -45,7 +46,6 @@ const es = {
         { tag: 'Financiamiento · Alto impacto', tc: 'rojo', hito: true, h: 'ONU Mujeres — Fondo Regional de apoyo a organizaciones y movimientos de mujeres y feministas', p: 'Diseño de capacitación en reproducción de plantas nativas con el apoyo técnico de la UTT Patagonia dirigida a asociadas de la cooperativa y personas de la comunidad LGBTQ+.' },
         { tag: 'Financiamiento · Alto impacto', tc: 'rojo', hito: true, h: '4° Fondo Internacional obtenido — Capacitaciones en Diseño Participativo del Hábitat', p: 'En el marco del proyecto "Construyendo incidencia política desde el territorio", Amapolas brinda charlas y capacitaciones abiertas a la comunidad en Diseño Participativo del Hábitat.' },
         { tag: 'Territorio', tc: 'verde', h: 'Visitas a Lofche Buenuleo y Lofche Melo — Senderos Interpretativos', p: 'Visitas en el marco del proyecto con Fundación Gente Nueva. Exploración del territorio y fortalecimiento del vínculo intercultural.', links: [['Ver reel 1 →', 'https://www.instagram.com/reel/DUeXBRdDo0g/'], ['Ver reel 2 →', 'https://www.instagram.com/reel/DVrAW8XDolC/']] },
-        { tag: 'En curso', tc: 'rojo', h: 'Desarrollo de campaña comunicacional y sitio web', p: 'Creación de la página web institucional y campaña de comunicación externa en el marco del tercer financiamiento internacional.' },
       ]],
     ] as [string, Ev[]][],
   },
@@ -87,7 +87,12 @@ const es = {
       { tag: 'Una mirada en profundidad', h: 'Dossier institucional', p: 'Un recorrido por la historia de Amapolas, sus proyectos, el enfoque que las articula y las alianzas que hacen posible su desarrollo. Disponible en español e inglés para medios y organizaciones que quieran conocer nuestra experiencia en profundidad.', links: [['Descargar ES →', '/dossier-amapolas-es.pdf'], ['Download EN →', '/dossier-amapolas-en.pdf']] as Link[] },
     ],
     boilerLabel: 'Boilerplate institucional — Texto de uso libre para medios',
-    boiler: 'Amapolas es una cooperativa de viviendas conducida íntegramente por mujeres y disidencias, fundada en 2022 en Bariloche, Patagonia Argentina (INAES N°63884). Desarrolla un modelo de hábitat comunitario con perspectiva feminista y enfoque regenerativo que articula vivienda cooperativa, proyectos agroecológicos e interculturalidad. Ha recibido tres ciclos consecutivos de financiamiento internacional de una misma ONG (2023, 2024 y 2025). Integra la Coalición Internacional para el Hábitat en Latinoamérica (HIC - AL) y la red latinoamericana TEC IN HAB (tecnologías integrales del hábitat).',
+    boiler: [
+      'Amapolas es una cooperativa de viviendas conducida íntegramente por mujeres y disidencias. Ha obtenido su Matrícula Nacional (INAES N°63884) en 2022 en Bariloche, Patagonia Argentina.',
+      'Desarrolla un modelo de hábitat comunitario con perspectiva feminista y enfoque regenerativo que articula vivienda cooperativa, proyectos agroecológicos e interculturalidad.',
+      'Ha recibido becas de formación y financiamiento internacional para diversos proyectos, de diferentes fundaciones y organizaciones, entre ellas, ONU Mujeres, que seleccionó el proyecto “Nativas Activas” (producción de plantas nativas) junto a otros 9 proyectos de toda Latinoamérica.',
+      'Integra la Coalición Internacional para el Hábitat en Latinoamérica (HIC - AL) y la red latinoamericana TEC IN HAB (tecnologías integrales del hábitat).',
+    ],
   },
 };
 
@@ -97,6 +102,7 @@ const en: typeof es = {
     description: 'Events, training, funding and media coverage of the Amapolas Cooperative since 2022. Press kit with press release, photos, logo and dossier, plus contact for journalists.',
     crumb: 'Actions and Press',
   },
+  chapters: { tag: 'Actions and Press', titles: ['Press', 'Press Kit', 'Events and Actions'] },
   hero: {
     home: 'Home', here: 'Actions and Press',
     title: ['Actions', 'and Press'],
@@ -130,7 +136,6 @@ const en: typeof es = {
         { tag: 'Funding · High impact', tc: 'rojo', hito: true, h: 'UN Women — Regional Fund supporting women’s and feminist organizations and movements', p: 'Design of a training in native plant propagation, with technical support from UTT Patagonia, for cooperative members and people from the LGBTQ+ community.' },
         { tag: 'Funding · High impact', tc: 'rojo', hito: true, h: '4th international fund — Training in Participatory Habitat Design', p: 'As part of the project "Building political advocacy from the territory", Amapolas offers talks and training on Participatory Habitat Design open to the community.' },
         { tag: 'Territory', tc: 'verde', h: 'Visits to Lofche Buenuleo and Lofche Melo — Interpretive Trails', p: 'Visits as part of the project with Fundación Gente Nueva. Exploring the territory and strengthening intercultural ties.', links: [['See reel 1 →', 'https://www.instagram.com/reel/DUeXBRdDo0g/'], ['See reel 2 →', 'https://www.instagram.com/reel/DVrAW8XDolC/']] },
-        { tag: 'In progress', tc: 'rojo', h: 'Communications campaign and website', p: 'Building the institutional website and an external communications campaign as part of the third international funding cycle.' },
       ]],
     ],
   },
@@ -172,7 +177,12 @@ const en: typeof es = {
       { tag: 'An in-depth look', h: 'Institutional dossier', p: 'A journey through Amapolas’ history, its projects, the approach that connects them and the alliances that make them possible. Available in Spanish and English for media and organizations wanting to learn about our experience in depth.', links: [['Descargar ES →', '/dossier-amapolas-es.pdf'], ['Download EN →', '/dossier-amapolas-en.pdf']] },
     ],
     boilerLabel: 'Institutional boilerplate — Free to use by media',
-    boiler: 'Amapolas is a housing cooperative led entirely by women and gender-diverse people, founded in 2022 in Bariloche, Argentine Patagonia (INAES No. 63884). It develops a community habitat model with a feminist perspective and a regenerative approach that brings together cooperative housing, agroecological projects and interculturality. It has received three consecutive cycles of international funding from the same NGO (2023, 2024 and 2025). It is a member of Habitat International Coalition Latin America (HIC-AL) and of the Latin American TEC IN HAB network (integrated habitat technologies).',
+    boiler: [
+      'Amapolas is a housing cooperative led entirely by women and gender-diverse people. It obtained its national registration (INAES No. 63884) in 2022 in Bariloche, Argentine Patagonia.',
+      'It develops a community habitat model with a feminist perspective and a regenerative approach that brings together cooperative housing, agroecological projects and interculturality.',
+      'It has received training grants and international funding for various projects from different foundations and organizations, including UN Women, which selected the “Nativas Activas” project (native plant production) along with 9 other projects from across Latin America.',
+      'It is a member of Habitat International Coalition Latin America (HIC-AL) and of the Latin American TEC IN HAB network (integrated habitat technologies).',
+    ],
   },
 };
 

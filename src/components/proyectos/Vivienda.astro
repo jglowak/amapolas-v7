@@ -4,7 +4,8 @@
 // Cambios del documento: hero, "La vivienda como derecho colectivo", "Un modelo replicable",
 // "Cómo queremos construir", estado actual (agroecológicos + Donorbox) y CTA. Se elimina el bloque
 // de meta de campaña con GlobalGiving. Doc 24/10: sin badge, sin "El cuidado como infraestructura"
-// ni plano; "Cómo queremos construir" antes de "Un modelo replicable" (4 ítems). Fotos pendientes. h4/h5 → h3 por jerarquía.
+// ni plano; "Cómo queremos construir" antes de "Un modelo replicable" (4 ítems). Doc 27/11: sin resumen
+// con ficha (su texto pasa al bloque de cohousing), galería antes de "Un modelo replicable" y sin estado actual. Fotos pendientes. h4/h5 → h3 por jerarquía.
 import { vivienda } from '../../i18n/vivienda';
 import { localePath, type Lang } from '../../i18n/ui';
 import '../../styles/pages/proyectos__vivienda.css';
@@ -39,7 +40,7 @@ const detIcons = [
   <div class="hero-body">
     <div class="hero-breadcrumb" role="navigation" aria-label={lang === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}>
       <a href={L('/')}>{c.hero.home}</a><span>/</span>
-      <a href={L('/proyectos')}>{c.hero.parent}</a><span>/</span>
+      <a href={`${L('/')}#proyectos`}>{c.hero.parent}</a><span>/</span>
       <span style="color:rgba(255,255,255,.6)" aria-current="page">{c.hero.here}</span>
     </div>
     <h1 class="hero-title">{c.hero.title}</h1>
@@ -47,30 +48,14 @@ const detIcons = [
   </div>
 </div>
 
-<!-- RESUMEN -->
-<section class="resumen">
-  <div class="resumen-inner">
-    <div>
-      <p class="section-eyebrow reveal">{c.resumen.eyebrow}</p>
-      <h2 class="section-title reveal">{c.resumen.title[0]}<br>{c.resumen.title[1]}</h2>
-      <div class="prose reveal">
-        {c.resumen.prose.map((p) => <p set:html={p} />)}
-      </div>
-    </div>
-    <div class="datos-clave reveal">
-      {c.resumen.datos.map(([l, v, estado]) => <div class:list={['dato', estado && 'estado']}><div class="dato-label">{l}</div><div class="dato-val">{v}</div></div>)}
-    </div>
-  </div>
-</section>
-
-<!-- COHOUSING -->
+<!-- EL PROYECTO (doc 27/11: texto de "La vivienda como derecho colectivo" + Cómo lo implementa + 4 apartados) -->
 <section class="cohousing-section">
   <div class="cohousing-inner">
     <div class="cohousing-text reveal">
       <p class="section-eyebrow">{c.cohousing.eyebrow}</p>
       <h2 class="section-title">{c.cohousing.title[0]}<br>{c.cohousing.title[1]}</h2>
       <div class="prose">
-        <p>{c.cohousing.prose}</p>
+        {c.cohousing.prose.map((p) => <p set:html={p} />)}
       </div>
       <div class="cohousing-def">
         <p set:html={c.cohousing.def} />
@@ -113,6 +98,22 @@ const detIcons = [
   </div>
 </section>
 
+<!-- GALERÍA (fotos pendientes) -->
+<section class="galeria">
+  <div class="galeria-header reveal">
+    <h2>{c.galeria.title}</h2>
+    <span class="galeria-note">{c.galeria.note}</span>
+  </div>
+  <div class="galeria-grid reveal">
+    {c.galeria.items.map((t, i) => (
+      <div class="galeria-item" onclick={`openLightbox(${i})`}>
+        <div class="galeria-item-overlay"><span class="galeria-zoom">{c.galeria.zoom}</span></div>
+        <span class="galeria-placeholder">{t} · {c.galeria.pending}</span>
+      </div>
+    ))}
+  </div>
+</section>
+
 <!-- REPLICABILIDAD -->
 <section class="replica-section">
   <div class="replica-inner">
@@ -133,22 +134,6 @@ const detIcons = [
   </div>
 </section>
 
-<!-- GALERÍA (fotos pendientes) -->
-<section class="galeria">
-  <div class="galeria-header reveal">
-    <h2>{c.galeria.title}</h2>
-    <span class="galeria-note">{c.galeria.note}</span>
-  </div>
-  <div class="galeria-grid reveal">
-    {c.galeria.items.map((t, i) => (
-      <div class="galeria-item" onclick={`openLightbox(${i})`}>
-        <div class="galeria-item-overlay"><span class="galeria-zoom">{c.galeria.zoom}</span></div>
-        <span class="galeria-placeholder">{t} · {c.galeria.pending}</span>
-      </div>
-    ))}
-  </div>
-</section>
-
 <!-- LIGHTBOX -->
 <div class="lightbox" id="lightbox">
   <button class="lightbox-close" onclick="closeLightbox()" aria-label={lang === 'es' ? 'Cerrar' : 'Close'}>✕</button>
@@ -157,29 +142,6 @@ const detIcons = [
   <button class="lightbox-nav lightbox-next" onclick="navLightbox(1)" aria-label={lang === 'es' ? 'Siguiente' : 'Next'}>›</button>
   <span class="lightbox-caption" id="lightboxCaption"></span>
 </div>
-
-<!-- ESTADO ACTUAL -->
-<section class="estado">
-  <div class="estado-inner">
-    <div>
-      <p class="section-eyebrow reveal">{c.estado.eyebrow}</p>
-      <h2 class="section-title reveal">{c.estado.title[0]}<br>{c.estado.title[1]}</h2>
-      <p class="estado-desc reveal">{c.estado.desc}</p>
-    </div>
-    <div class="timeline reveal">
-      {c.estado.items.map((t) => (
-        <div class="timeline-item">
-          <div class={`timeline-dot ${t.dot}`}></div>
-          <div class="timeline-content">
-            <h3>{t.h}</h3>
-            <p>{t.p}</p>
-            <span class="timeline-year">{t.y}</span>
-          </div>
-        </div>
-      ))}
-    </div>
-  </div>
-</section>
 
 <!-- DONAR CTA -->
 <div class="donar-cta">
@@ -191,7 +153,6 @@ const detIcons = [
   <div class="donar-cta-actions reveal">
     <a href={L('/donar')} class="btn-primary">{c.donar.cta}</a>
     <a href={L('/comunidad')} class="btn-outline-white">{c.donar.other}</a>
-    <p class="donar-note">{c.donar.note}</p>
   </div>
 </div>
 
