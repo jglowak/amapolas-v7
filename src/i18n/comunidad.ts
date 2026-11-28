@@ -85,8 +85,6 @@ const es = {
     eyebrow: 'Red de apoyo',
     title: ['Quienes aportan, hacen', 'posible el proyecto'],
     body: 'Detrás de cada paso de la cooperativa hay personas que deciden acompañar este proceso. Sus aportes nos permiten transformar una visión en una realidad concreta.',
-    muro: 'Los nombres de donantes se publicarán aquí con autorización expresa.',
-    muroLink: 'Sé la primera persona en aparecer →',
   },
 };
 
@@ -174,8 +172,6 @@ const en: typeof es = {
     eyebrow: 'Support network',
     title: ['Those who give', 'make the project possible'],
     body: 'Behind every step the cooperative takes are people who choose to support this process. Their contributions let us turn a vision into a concrete reality.',
-    muro: 'Donor names will be published here with their express permission.',
-    muroLink: 'Be the first to appear →',
   },
 };
 
