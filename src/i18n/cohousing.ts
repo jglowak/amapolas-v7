@@ -13,9 +13,9 @@ export const cohousing = {
     },
     cohousing: {
       eyebrow: 'Cohousing',
-      title: ['Un modelo pensado para', 'la vida comunitaria'],
+      title: ['Pensado para', 'la vida comunitaria'],
       prose: [
-        'Para Amapolas, el cohousing es una forma de proyectar una vida comunitaria donde los espacios compartidos tienen un rol central: serán parte de una infraestructura pensada para encontrarnos, organizarnos, aprender y cuidar.',
+        'Para Amapolas, <strong>el cohousing es una forma de proyectar una vida comunitaria</strong> donde los espacios compartidos tienen un rol central: serán parte de una infraestructura pensada para encontrarnos, organizarnos, aprender y cuidar.',
         'Así, los espacios comunes no quedan reducidos a una intención: <strong>se incorporan desde el diseño del barrio</strong> y permiten construir una comunidad basada en la participación, la cooperación y el cuidado.',
       ],
       def: '<strong>¿Por qué importa para Amapolas?</strong> Para mujeres y disidencias, el cohousing no es solo una opción habitacional: es una estrategia de autonomía. Compartir ciertos recursos y espacios reduce la carga individual del trabajo doméstico y de cuidado, históricamente recaída sobre los cuerpos feminizados.',
@@ -59,6 +59,7 @@ export const cohousing = {
       title: ['Sumate a construir', 'otra forma de habitar'],
       body: 'Tu aporte nos ayuda a seguir desarrollando un modelo de vivienda donde el cuidado, la comunidad y la autonomía sean parte del diseño desde el comienzo.',
       cta: 'Donar ahora →',
+      other: 'Otras formas de colaborar',
     },
   },
   en: {
@@ -74,9 +75,9 @@ export const cohousing = {
     },
     cohousing: {
       eyebrow: 'Cohousing',
-      title: ['A model designed for', 'community life'],
+      title: ['Designed for', 'community life'],
       prose: [
-        'For Amapolas, cohousing is a way of planning a community life in which shared spaces play a central role: they will be part of an infrastructure designed for gathering, organizing, learning and caring.',
+        'For Amapolas, <strong>cohousing is a way of planning a community life</strong> in which shared spaces play a central role: they will be part of an infrastructure designed for gathering, organizing, learning and caring.',
         'Shared spaces are not just an intention: <strong>they are built into the neighborhood’s design</strong> and make it possible to build a community based on participation, cooperation and care.',
       ],
       def: '<strong>Why it matters for Amapolas.</strong> For women and gender-diverse people, cohousing is not just a housing option: it is a strategy for autonomy. Sharing certain resources and spaces reduces the individual burden of domestic and care work, which has historically fallen on feminized bodies.',
@@ -120,6 +121,7 @@ export const cohousing = {
       title: ['Help build another', 'way of living'],
       body: 'Your contribution helps us keep developing a housing model where care, community and autonomy are part of the design from the start.',
       cta: 'Donate now →',
+      other: 'Other ways to get involved',
     },
   },
 } as const;
