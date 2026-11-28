@@ -6,7 +6,8 @@
 // agroecológica" y "Medicina ancestral" fuera; "Estado actual" de plantas como párrafo; hongos sin
 // punteo regenerativo; CTA solo con "Donar ahora". Doc 24/10: sin estado de apicultura, primeros
 // resultados, aliadas, proceso de cultivo ni Tambo Báez; "Experiencias que abren camino" antes de
-// la galería de hongos. Fotos pendientes. h5 → h4 por jerarquía.
+// la galería de hongos. Doc 27/11: sin "Economía regenerativa", apiario sin título ni "Veintitrés kilos",
+// objetivos 2×2 con foto, hongos sin nota de cosechas ni años en el estado actual, cierre con dos botones. Fotos pendientes. h5 → h4 por jerarquía.
 import { productivos } from '../../i18n/productivos';
 import { localePath, type Lang } from '../../i18n/ui';
 import '../../styles/pages/proyectos__productivos.css';
@@ -56,7 +57,6 @@ const lbs = ['api', 'plantas', 'hongos'];
     <div class="resumen-inner">
       <div>
         <p class="section-eyebrow verde reveal">{c.api.eyebrow}</p>
-        <h3 class="section-title reveal">{c.api.h2[0]}<br>{c.api.h2[1]}</h3>
         <div class="prose reveal">
           {c.api.prose.map((p) => <p set:html={p} />)}
         </div>
@@ -86,10 +86,11 @@ const lbs = ['api', 'plantas', 'hongos'];
     <div class="objetivos-inner">
       <p class="section-eyebrow verde reveal">{c.api.objEyebrow}</p>
       <h3 class="section-title reveal">{c.api.objTitle}</h3>
-      <div class="objetivos-grid reveal">
+      <div class="objetivos-grid objetivos-grid--foto reveal">
         {c.api.objetivos.map(([h, p], i) => (
           <div class="objetivo"><div class="objetivo-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--verde)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" set:html={objIcons[i]} /></div><h4>{h}</h4><p>{p}</p></div>
         ))}
+        <div class="objetivo-foto" role="img" aria-label={c.api.objPhoto}><span>{c.api.objPhoto}</span></div>
       </div>
     </div>
   </div>
@@ -217,7 +218,7 @@ const lbs = ['api', 'plantas', 'hongos'];
     <div class="estado-inner">
       <div><p class="section-eyebrow reveal">{c.hongos.estadoEyebrow}</p><h3 class="section-title reveal">{c.hongos.estadoTitle}</h3></div>
       <div class="timeline reveal">
-        {c.hongos.timeline.map((t) => <div class="timeline-item"><div class={`timeline-dot ${t.dot}`}></div><div class="timeline-content"><h4>{t.h}</h4><p>{t.p}</p><span class="timeline-year">{t.y}</span></div></div>)}
+        {c.hongos.timeline.map((t) => <div class="timeline-item"><div class={`timeline-dot ${t.dot}`}></div><div class="timeline-content"><h4>{t.h}</h4><p>{t.p}</p>{t.y && <span class="timeline-year">{t.y}</span>}</div></div>)}
       </div>
     </div>
   </div>
@@ -232,6 +233,7 @@ const lbs = ['api', 'plantas', 'hongos'];
   </div>
   <div class="donar-cta-actions reveal">
     <a href={L('/donar')} class="btn-primary">{c.donar.cta}</a>
+    <a href={L('/comunidad')} class="btn-outline-white">{c.donar.other}</a>
   </div>
 </div>
 
