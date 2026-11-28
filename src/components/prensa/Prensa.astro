@@ -42,8 +42,12 @@ const f = c.contacto.form;
   </div>
 </div>
 
-<!-- PRENSA (MEDIOS) -->
-<section class="prensa-dest" id="prensa">
+<!-- 1 PRENSA (separador numerado como en Proyectos agroecológicos, doc 27/11) -->
+<div class="pr-chapter pr-rojo" id="prensa">
+  <div class="pr-chapter-num" aria-hidden="true">01</div>
+  <div><p class="pr-chapter-tag">{c.chapters.tag}</p><h2 class="pr-chapter-title">{c.chapters.titles[0]}</h2></div>
+</div>
+<section class="prensa-dest">
   <div class="prensa-dest-inner">
     <p class="section-eyebrow rojo reveal">{c.medios.eyebrow}</p>
     <h2 class="section-title reveal">{c.medios.title}</h2>
@@ -122,8 +126,12 @@ const f = c.contacto.form;
   </div>
 </section>
 
-<!-- KIT DE PRENSA -->
-<section class="kit-section" id="kit">
+<!-- 2 KIT DE PRENSA -->
+<div class="pr-chapter pr-verde" id="kit">
+  <div class="pr-chapter-num" aria-hidden="true">02</div>
+  <div><p class="pr-chapter-tag">{c.chapters.tag}</p><h2 class="pr-chapter-title">{c.chapters.titles[1]}</h2></div>
+</div>
+<section class="kit-section">
   <div class="kit-inner">
     <div class="kit-header">
       <div class="kit-header-text">
@@ -163,13 +171,17 @@ const f = c.contacto.form;
 
     <div class="kit-boilerplate reveal">
       <p class="kit-boilerplate-label">{c.kit.boilerLabel}</p>
-      <p class="kit-boilerplate-text">{c.kit.boiler}</p>
+      <div class="kit-boilerplate-text">{c.kit.boiler.map((t) => <p>{t}</p>)}</div>
     </div>
   </div>
 </section>
 
-<!-- EVENTOS Y ACCIONES -->
-<section class="timeline-section" id="eventos">
+<!-- 3 EVENTOS Y ACCIONES -->
+<div class="pr-chapter pr-dark" id="eventos">
+  <div class="pr-chapter-num" aria-hidden="true">03</div>
+  <div><p class="pr-chapter-tag">{c.chapters.tag}</p><h2 class="pr-chapter-title">{c.chapters.titles[2]}</h2></div>
+</div>
+<section class="timeline-section">
   <div class="timeline-inner">
     <p class="section-eyebrow rojo reveal">{c.eventos.eyebrow}</p>
     <h2 class="section-title reveal">{c.eventos.title}</h2>

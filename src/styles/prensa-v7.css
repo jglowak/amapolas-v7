@@ -11,3 +11,18 @@ body .year-label{opacity:.55}
 body .kit-header-text .section-eyebrow,body .kit-contacto-label,body .kit-boilerplate-label,body .kit-material-tag{color:rgba(255,255,255,.68)}
 body .kit-contacto-cargo,body .kit-material-desc{color:rgba(255,255,255,.75)}
 body .kit-contacto-email,body .kit-material-link{color:var(--rojo-claro)}
+
+/* Doc 27/11 */
+/* Separadores numerados 1 Prensa · 2 Kit · 3 Eventos, con el diseño de los capítulos de Proyectos agroecológicos */
+.pr-chapter{padding:3.5rem 4rem 2.5rem;display:flex;align-items:center;gap:2rem;scroll-margin-top:70px}
+.pr-chapter.pr-rojo{background:#cc4c32}.pr-chapter.pr-verde{background:var(--verde)}.pr-chapter.pr-dark{background:#2e3040}
+.pr-chapter-num{font-size:clamp(3.5rem,6vw,5.5rem);font-weight:800;line-height:1;letter-spacing:-.06em;color:rgba(255,255,255,.12);user-select:none}
+.pr-chapter-tag{font-size:.6rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#fff;margin-bottom:.5rem}
+.pr-chapter-title{font-size:clamp(1.8rem,3vw,2.8rem);font-weight:800;letter-spacing:-.03em;line-height:1;color:#fff}
+@media(max-width:1100px){.pr-chapter{padding:2.5rem 2rem 2rem;gap:1.2rem}}
+/* Kit de prensa con más aire: tarjetas separadas y boilerplate despegado */
+.kit-header{margin-bottom:4.5rem}
+.kit-materiales-grid{gap:1rem;background:none}
+.kit-material{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:3px;padding:2.2rem 1.9rem}
+.kit-boilerplate{margin-top:2.5rem}
+.kit-boilerplate-text p+p{margin-top:.8rem}
