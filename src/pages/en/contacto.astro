@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import Contacto from '../../components/contacto/Contacto.astro';
+import { contacto } from '../../i18n/contacto';
+import { site } from '../../config/site';
+const { title, description, crumb } = contacto.en.meta;
+const page = { '@type': 'ContactPage', name: title, description, about: { '@id': `${site.url}/#organization` } };
+---
+<Base lang="en" title={title} description={description} breadcrumbs={[{ name: crumb, path: '/contacto' }]} graph={[page]}>
+  <Contacto lang="en" />
+</Base>

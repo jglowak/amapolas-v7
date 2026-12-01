@@ -53,6 +53,7 @@ export const site = {
 
   // Formularios y newsletter: worker/index.js (Brevo). Turnstile: site key pública (vacía = sin captcha).
   forms: {
+    contacto: '/api/contacto',
     prensa: '/api/contacto',
     alianzas: '/api/contacto',
     sponsors: '/api/contacto',

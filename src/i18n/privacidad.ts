@@ -27,7 +27,7 @@ const es = {
       blocks: [
         { p: 'Solo recibimos los datos que nos das y los mínimos necesarios para que el sitio funcione:' },
         { ul: [
-          '<strong>Formularios</strong> (contacto de prensa, alianzas institucionales, sponsors y pedido de balance): nombre, correo electrónico, organización o medio, país, tipo de organización, áreas de interés y el mensaje que escribas.',
+          '<strong>Formularios</strong> (contacto general, contacto de prensa, alianzas institucionales, sponsors y pedido de balance): nombre, correo electrónico, organización o medio, país, tipo de organización, áreas de interés y el mensaje que escribas.',
           '<strong>Newsletter</strong>: tu correo electrónico. La suscripción se confirma con un correo (doble confirmación) y podés darte de baja en cualquier momento desde el enlace que incluye cada envío.',
           '<strong>Donaciones</strong>: se realizan en las plataformas de Donorbox (internacional) o Mercado Pago (Argentina). Esas plataformas procesan el pago y nos informan los datos de la donación (por ejemplo, nombre, correo, monto y fecha). <strong>Amapolas no recibe ni guarda datos de tarjetas ni de cuentas bancarias.</strong>',
           '<strong>Navegación</strong>: solo si aceptás las cookies de analítica, datos de uso del sitio (páginas visitadas, tiempo de visita, tipo de dispositivo y navegador, país o ciudad aproximados) a través de Google Analytics y Microsoft Clarity.',
@@ -139,7 +139,7 @@ const en: typeof es = {
       blocks: [
         { p: 'We only receive the data you give us and the minimum needed for the site to work:' },
         { ul: [
-          '<strong>Forms</strong> (press contact, institutional alliances, sponsors and financial statement requests): name, email, organization or media outlet, country, type of organization, areas of interest and the message you write.',
+          '<strong>Forms</strong> (general contact, press contact, institutional alliances, sponsors and financial statement requests): name, email, organization or media outlet, country, type of organization, areas of interest and the message you write.',
           '<strong>Newsletter</strong>: your email address. Your subscription is confirmed by email (double opt-in) and you can unsubscribe at any time using the link included in every email.',
           '<strong>Donations</strong>: they are made on Donorbox (international) or Mercado Pago (Argentina). These platforms process the payment and share the donation details with us (for example, name, email, amount and date). <strong>Amapolas does not receive or store card or bank account details.</strong>',
           '<strong>Browsing</strong>: only if you accept analytics cookies, data about how the site is used (pages visited, visit length, device and browser type, approximate country or city) through Google Analytics and Microsoft Clarity.',
