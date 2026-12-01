@@ -1,0 +1,84 @@
+---
+// Contacto (/contacto). Reutiliza el diseño de "¿Querés cubrir nuestra historia?" de Acciones y Prensa
+// (pages/prensa.css): hero oscuro, canales a la izquierda y formulario a la derecha.
+// El formulario va a /api/contacto con form "contacto" (worker/index.js → info@amapolas.org).
+// El mail no se muestra en la página (antispam).
+import { contacto } from '../../i18n/contacto';
+import { site } from '../../config/site';
+import { localePath, type Lang } from '../../i18n/ui';
+import FormScript from '../FormScript.astro';
+import PrivacyNote from '../PrivacyNote.astro';
+import '../../styles/pages/prensa.css';
+import '../../styles/legibilidad-interiores.css';
+import '../../styles/prensa-v7.css';
+import '../../styles/contacto.css';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = contacto[lang];
+const f = c.form;
+const L = (p: string) => localePath(lang, p);
+const icon = {
+  wa: '<path d="M21 11.5a8.4 8.4 0 01-12.5 7.3L3 20l1.3-5.3A8.5 8.5 0 1121 11.5z"></path>',
+  ig: '<rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1"></circle>',
+  in: '<path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle>',
+  pin: '<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"></path><circle cx="12" cy="10" r="3"></circle>',
+};
+const svg = (d: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+---
+<div class="hero" id="hero">
+  <div class="hero-body">
+    <div class="hero-breadcrumb" role="navigation" aria-label={lang === 'es' ? 'Ruta de navegación' : 'Breadcrumb'}>
+      <a href={L('/')}>{c.hero.home}</a><span>/</span>
+      <span aria-current="page">{c.hero.here}</span>
+    </div>
+    <h1 class="hero-title">{c.hero.title}</h1>
+    <p class="hero-subtitle">{c.hero.subtitle}</p>
+  </div>
+</div>
+
+<section class="contacto-prensa">
+  <div class="contacto-prensa-inner">
+    <div class="reveal">
+      <p class="section-eyebrow">{c.info.eyebrow}</p>
+      <h2 class="section-title">{c.info.title[0]}</h2>
+      <p class="cp-desc">{c.info.desc}</p>
+      <ul class="cp-info ct-canales">
+        <li class="cp-item"><Fragment set:html={svg(icon.wa)} /><a href={site.social.whatsapp} target="_blank" rel="noopener">{c.info.whatsapp}</a></li>
+        <li class="cp-item"><Fragment set:html={svg(icon.ig)} /><a href={site.social.instagram} target="_blank" rel="noopener">Instagram</a></li>
+        <li class="cp-item"><Fragment set:html={svg(icon.in)} /><a href={site.social.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
+        <li class="cp-item"><Fragment set:html={svg(icon.pin)} />{c.info.lugar}</li>
+      </ul>
+      <a href={L('/prensa#prensa')} class="ct-prensa">{c.info.prensa}</a>
+    </div>
+
+    <div class="form-card reveal">
+      <form id="contactoForm" method="POST" data-form="contacto" data-endpoint={site.forms.contacto} data-subject={f.subject} onsubmit="amapolasSubmit(event,'contactoSuccess')">
+        <div class="form-row">
+          <label class="form-label" for="c_nombre">{f.nombre}</label>
+          <input class="form-input" type="text" id="c_nombre" name="nombre" placeholder={f.nombrePh} required autocomplete="name">
+        </div>
+        <div class="form-row">
+          <label class="form-label" for="c_email">{f.email}</label>
+          <input class="form-input" type="email" id="c_email" name="email" placeholder={f.emailPh} required autocomplete="email">
+        </div>
+        <div class="form-row">
+          <label class="form-label" for="c_mensaje">{f.mensaje}</label>
+          <textarea class="form-textarea" id="c_mensaje" name="mensaje" placeholder={f.mensajePh} required></textarea>
+        </div>
+        {site.forms.turnstileSiteKey && <div class="turnstile-wrap"><div class="cf-turnstile" data-sitekey={site.forms.turnstileSiteKey} data-theme="light" data-language={lang}></div></div>}
+        <button type="submit" class="btn-submit" id="contactoBtn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          {f.enviar}
+        </button>
+        <PrivacyNote lang={lang} />
+      </form>
+      <div class="form-success" id="contactoSuccess" role="status">
+        <h3>{c.ok[0]}</h3>
+        <p>{c.ok[1]}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<FormScript lang={lang} />

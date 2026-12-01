@@ -2,7 +2,7 @@
 // Copia literal del <footer> de v5 (index.html). Cambian los ítems según el documento
 // de correcciones; los datos de contacto y redes salen de src/config/site.ts.
 // Doc 27/11: Quiénes somos → inicio, Proyectos → "Nuestros proyectos" de la home, Alianzas → Comunidad,
-// sin Facebook. Línea legal: política de privacidad y "Configurar cookies" (reabre el aviso, CookieConsent.astro).
+// sin Facebook. "Escribinos" lleva a /contacto (el mail no se muestra, antispam). Línea legal: política de privacidad y "Configurar cookies" (reabre el aviso, CookieConsent.astro).
 // Los <h5> de columna pasan a <h2 class="foot-h"> (mismo estilo) para no saltar niveles de título.
 import { Image } from 'astro:assets';
 import logo from '../assets/img/logo_amapolas.png';
@@ -42,7 +42,7 @@ const year = new Date().getFullYear();
     <div class="foot-col">
       <h2 class="foot-h">{t.contacto}</h2>
       <ul>
-        <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+        <li><a href={L('/contacto')}>{t.escribinos}</a></li>
         <li><a href={site.social.linkedin} target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a href={site.social.instagram} target="_blank" rel="noopener">Instagram</a></li>
       </ul>

@@ -1,0 +1,6 @@
+/* /contacto: complementa pages/prensa.css (mismo diseño que el formulario de prensa) */
+.ct-canales{list-style:none;padding:0;margin:0}
+.ct-canales a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.ct-canales a:hover{color:var(--azul)}
+.ct-prensa{display:inline-block;margin-top:2rem;font-size:.85rem;font-weight:700;color:var(--azul);text-decoration:underline;text-underline-offset:3px}
+.contacto-prensa .form-textarea{min-height:160px}
