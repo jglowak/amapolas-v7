@@ -70,11 +70,23 @@ const L = (p: string) => localePath(lang, p);
   </div>
 </div>
 
+<!-- GALERÍA (doc 30/11: espacio para fotos entre los datos y el CTA) -->
+<div class="gen-galeria">
+  <div class="gen-galeria-inner">
+    <h2 class="gen-galeria-title reveal">{c.galeria.title}</h2>
+    <div class="gen-galeria-grid reveal">
+      {Array.from({ length: c.galeria.n }, () => (
+        <div class="gen-galeria-item"><span>{c.galeria.pending}</span></div>
+      ))}
+    </div>
+  </div>
+</div>
+
 <!-- DONAR CTA -->
 <div class="donar-cta">
   <div class="donar-cta-text reveal">
     <h2>{c.donar.title[0]}<br>{c.donar.title[1]}</h2>
-    <p class="donar-lead"><em>{c.donar.lead}</em></p>
+    <p class="donar-lead">{c.donar.lead}</p>
     <p>{c.donar.body}</p>
   </div>
   <div class="donar-cta-actions reveal">
