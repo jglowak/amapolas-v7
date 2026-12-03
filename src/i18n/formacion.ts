@@ -28,8 +28,8 @@ export const formacion = {
       ],
     },
     donar: {
-      eyebrow: 'Impulsá el aprendizaje colectivo',
-      title: ['Tu aporte hace posible', 'la formación'],
+      eyebrow: 'Tu aporte hace posible la formación',
+      title: ['Impulsá el aprendizaje', 'colectivo'],
       body: 'Con tu donación podemos sostener y ampliar nuestros programas de formación y capacitación, creando espacios para aprender y compartir saberes para la transformación social.',
       cta: 'Donar ahora →',
       other: 'Otras formas de colaborar',
@@ -63,8 +63,8 @@ export const formacion = {
       ],
     },
     donar: {
-      eyebrow: 'Boost collective learning',
-      title: ['Your support makes', 'training possible'],
+      eyebrow: 'Your support makes training possible',
+      title: ['Boost collective', 'learning'],
       body: 'With your donation we can sustain and expand our training programs, creating spaces to learn and share knowledge for social transformation.',
       cta: 'Donate now →',
       other: 'Other ways to get involved',
