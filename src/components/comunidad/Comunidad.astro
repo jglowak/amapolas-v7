@@ -9,6 +9,7 @@
 import DonationBox from '../DonationBox.astro';
 import FormScript from '../FormScript.astro';
 import PrivacyNote from '../PrivacyNote.astro';
+import PhotoMarquee from '../PhotoMarquee.astro';
 import { comunidad } from '../../i18n/comunidad';
 import { site } from '../../config/site';
 import { localePath, type Lang } from '../../i18n/ui';
@@ -174,6 +175,9 @@ const sf = c.sponsors.form;
 </section>
 
 <!-- SPONSORS (bloque nuevo con el diseño de "Fundaciones y organizaciones") -->
+<!-- Doc 01/12: fotos en loop antes de Sponsors (mucho texto y pocas imágenes) -->
+<div class="com-fotos"><PhotoMarquee label={c.fotos.label} alt={c.fotos.alt} bg="var(--crema)" spaced={false} /></div>
+
 <section class="institucional-section sponsors-section" id="sponsors">
   <div class="institucional-inner">
     <div class="institucional-left reveal">
