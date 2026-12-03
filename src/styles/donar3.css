@@ -41,7 +41,7 @@
 @media(max-width:640px){
   .d3-top{background:linear-gradient(var(--azul) 0,var(--azul) 400px,var(--crema) 400px);padding:6.5rem 1rem 3rem}
   .d3-head{margin-bottom:1.4rem}
-  .d3-section{padding:4rem 1.25rem}
+  .d3-section{padding:4rem 2rem}
   .d3-impact{flex-direction:column;align-items:flex-start;gap:.2rem}
 }
 

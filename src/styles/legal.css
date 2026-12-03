@@ -32,4 +32,4 @@
   .legal-toc{position:static}
   .legal-hero{min-height:38vh}
 }
-@media(max-width:640px){.legal{padding:3rem 1.25rem 4rem}.legal-section tbody th{white-space:normal}}
+@media(max-width:640px){.legal{padding:3rem 2rem 4rem}.legal-section tbody th{white-space:normal}}
