@@ -22,3 +22,5 @@ body .cuidado-text .section-eyebrow{font-size:.68rem;line-height:normal;margin-b
 /* Foto del bloque Cohousing con el alto de la columna de texto, como en Hábitat sustentable */
 .eje-photo-alta{aspect-ratio:auto;align-self:stretch;min-height:420px}
 @media(max-width:1100px){.eje-photo-alta{aspect-ratio:4/3;min-height:0}}
+/* Doc 01/12: la columna derecha termina a la misma altura que el bloque de la izquierda */
+body .cuidado-inner{align-items:end}

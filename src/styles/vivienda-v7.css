@@ -28,3 +28,7 @@ body .donar-cta .btn-primary{color:var(--rojo-texto)}
 /* Doc 27/11: "De experiencia local a propuesta colectiva" se veía grande porque la regla de los párrafos
    (.replica-header p) también le pegaba a la volanta. Vuelve al tamaño del resto de las volantas. */
 body .replica-header .section-eyebrow{font-size:.68rem;line-height:normal;margin-top:0;margin-bottom:1rem}
+/* Doc 01/12: el recuadro de la derecha termina a la misma altura que el texto de la izquierda */
+body .cohousing-inner{align-items:end}
+/* Doc 01/12: los títulos de sección con el mismo tamaño que el del CTA y la home (antes quedaban más chicos) */
+body .section-title{font-size:clamp(1.9rem,3vw,2.8rem)}

@@ -1,0 +1,42 @@
+---
+// Tira de fotos en movimiento continuo, de borde a borde, sin título (doc 01/12: Prensa debajo de
+// "Cobertura mediática" y Comunidad antes de Sponsors). Mismo mecanismo que la de las socias en la
+// home: la lista va dos veces y se desplaza -50% en loop; se pausa al pasar el mouse y queda quieta
+// con "reducir movimiento". Mientras no haya fotos muestra el placeholder de v5.
+interface Props {
+  label: string;          // texto del placeholder ("Foto pendiente")
+  alt: string;            // descripción de la tira para lectores de pantalla
+  count?: number;
+  photos?: string[];      // rutas de las fotos cuando estén
+  bg?: string;            // fondo de la sección (igual al de la sección anterior)
+  spaced?: boolean;       // aire abajo (false si la sección siguiente ya trae su padding con el mismo fondo)
+}
+const { label, alt, count = 8, photos = [], bg = '#fff', spaced = true } = Astro.props;
+const items = photos.length ? photos : Array.from({ length: count }, () => '');
+const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>';
+---
+<div class:list={["pm", { "pm--flush": !spaced }]} style={`background:${bg}`} role="img" aria-label={alt}>
+  <div class="pm-track">
+    {[0, 1].map(() => items.map((src) => (
+      <div class="pm-item" aria-hidden="true">
+        {src ? <img src={src} alt="" loading="lazy" decoding="async" /> : <div class="pm-ph"><Fragment set:html={icon} /><span>{label}</span></div>}
+      </div>
+    )))}
+  </div>
+</div>
+
+<style>
+  .pm{overflow:hidden;padding:0 0 6rem}
+  .pm--flush{padding-bottom:0!important}
+  .pm-track{display:flex;gap:4px;width:max-content;animation:pm-scroll 40s linear infinite}
+  .pm:hover .pm-track{animation-play-state:paused}
+  @keyframes pm-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .pm-item{position:relative;overflow:hidden;width:360px;flex-shrink:0;aspect-ratio:4/3;background:rgba(36,37,46,.08)}
+  .pm-item img{width:100%;height:100%;object-fit:cover;display:block}
+  .pm-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem}
+  .pm-ph :global(svg){width:28px;height:28px;color:rgba(36,37,46,.25)}
+  .pm-ph span{font-size:.55rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(36,37,46,.4)}
+  @media(max-width:1100px){.pm{padding-bottom:4rem}.pm-track{animation-duration:26s}}
+  @media(max-width:640px){.pm-item{width:260px}}
+  @media(prefers-reduced-motion:reduce){.pm-track{animation:none}}
+</style>

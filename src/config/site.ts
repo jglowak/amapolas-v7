@@ -30,21 +30,19 @@ export const site = {
     // campaña de Donorbox). Para inglés: duplicar la campaña en inglés y poner su slug en `en`.
     donorboxCampaign: { es: 'ayudanos-a-comprar-el-terreno', en: 'ayudanos-a-comprar-el-terreno' },
     mercadoPago: 'https://link.mercadopago.com.ar/amapolas', // TODO: ejemplo
-    // Montos de Mercado Pago (ARS) para /donar2. Cada monto necesita su propio link de pago
-    // (único) o de suscripción (mensual). TODO: montos y links reales; mientras `url` esté vacío,
-    // el botón lleva al link general de arriba.
+    // Montos de Mercado Pago, en dólares (se debitan en pesos al tipo de cambio de Mercado Pago).
+    // Mismos montos que Donorbox (doc). Cada monto necesita su propio link de pago (único) o de
+    // suscripción (mensual). TODO: links reales; mientras `url` esté vacío, el botón lleva al link
+    // general de arriba.
     mercadoPagoAmounts: {
       once: [
-        { ars: 10000, url: '' },
-        { ars: 25000, url: '', featured: true },
-        { ars: 50000, url: '' },
-        { ars: 100000, url: '' },
+        { usd: 35, url: '' },
+        { usd: 100, url: '', featured: true },
+        { usd: 500, url: '' },
       ],
       monthly: [
-        { ars: 5000, url: '' },
-        { ars: 10000, url: '', featured: true },
-        { ars: 25000, url: '' },
-        { ars: 50000, url: '' },
+        { usd: 35, url: '', featured: true },
+        { usd: 100, url: '' },
       ],
       otherOnce: '', // link con monto libre (opcional)
       otherMonthly: '',

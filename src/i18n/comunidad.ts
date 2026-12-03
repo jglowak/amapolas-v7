@@ -59,6 +59,7 @@ const es = {
     },
     ok: ['¡Propuesta enviada!', 'Nos ponemos en contacto a la brevedad. Gracias por el interés en articular con Amapolas.'],
   },
+  fotos: { label: 'Foto pendiente', alt: 'Fotos de la cooperativa y sus actividades' },
   sponsors: {
     eyebrow: 'Sponsors',
     title: 'Compromiso que se transforma en impacto',
@@ -146,6 +147,7 @@ const en: typeof es = {
     },
     ok: ['Proposal sent!', 'We will get back to you soon. Thank you for your interest in working with Amapolas.'],
   },
+  fotos: { label: 'Photo pending', alt: 'Photos of the cooperative and its activities' },
   sponsors: {
     eyebrow: 'Sponsors',
     title: 'Commitment that becomes impact',

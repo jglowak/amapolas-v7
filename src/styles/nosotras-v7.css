@@ -46,5 +46,7 @@ body .hero .hero-breadcrumb,body .hero .hero-breadcrumb a,body .hero .hero-bread
 .socias-head-text p{max-width:none}
 /* Cita de misión sin negrita */
 .mision-text{font-weight:400}
-/* Cierre: frase en itálica debajo del título */
-body .donar-cta-text .donar-lead{font-size:1.15rem;color:#fff;margin:-.4rem 0 .9rem}
+/* Cierre: frase debajo del título, con la misma letra que el texto */
+body .donar-cta-text .donar-lead{margin-bottom:.4rem}
+/* Ejes: los tres títulos a la misma altura (la volanta es un <p> y heredaba el flex:1 del texto) */
+body .eje-card .eje-num{flex:0 0 auto}

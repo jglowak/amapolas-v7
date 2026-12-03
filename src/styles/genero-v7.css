@@ -10,4 +10,14 @@ body .cifras-sources,body .cifras-sources a{color:rgba(36,37,46,.72)}
 body .donar-cta{background:var(--rojo-fondo)}
 body .donar-cta .btn-primary{color:var(--rojo-texto)}
 /* Cierre de Género (doc 27/11): frase en itálica debajo del título */
-body .donar-cta-text .donar-lead{font-size:1.15rem;color:#fff;margin:-.4rem 0 .9rem}
+body .donar-cta-text .donar-lead{margin-bottom:.4rem}
+/* Galería entre los datos y el CTA (mismo formato que las galerías de Productivos) */
+.gen-galeria{background:#fff;padding:5rem 4rem}
+.gen-galeria-inner{max-width:1200px;margin:0 auto}
+.gen-galeria-title{font-size:1.2rem;font-weight:800;letter-spacing:-.02em;margin-bottom:2rem}
+.gen-galeria-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.gen-galeria-item{aspect-ratio:4/3;position:relative;overflow:hidden;border-radius:3px;background:rgba(36,37,46,.08);display:flex;align-items:center;justify-content:center}
+.gen-galeria-item img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gen-galeria-item span{font-size:.58rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(36,37,46,.7)}
+@media(max-width:1100px){.gen-galeria{padding:4rem 2rem}}
+@media(max-width:640px){.gen-galeria-grid{grid-template-columns:1fr}}

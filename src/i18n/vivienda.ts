@@ -46,7 +46,7 @@ export const vivienda = {
     },
     detalles: {
       eyebrow: 'Enfoque constructivo',
-      title: 'Cómo queremos construir',
+      title: ['Cómo queremos', 'construir'],
       items: [
         ['Bioconstrucción', 'Barro, madera recuperada y materiales naturales del territorio. Paredes que respiran, regulan temperatura y son saludables para quienes las habiten.'],
         ['Diseño bioclimático', 'Orientación solar, ventilación natural y masa térmica para reducir el consumo energético y garantizar confort en el clima patagónico.'],
@@ -110,7 +110,7 @@ export const vivienda = {
     },
     detalles: {
       eyebrow: 'Building approach',
-      title: 'How we want to build',
+      title: ['How we want', 'to build'],
       items: [
         ['Natural building', 'Earth, reclaimed timber and natural local materials. Walls that breathe, regulate temperature and are healthy for those who live within them.'],
         ['Bioclimatic design', 'Solar orientation, natural ventilation and thermal mass to reduce energy use and ensure comfort in the Patagonian climate.'],

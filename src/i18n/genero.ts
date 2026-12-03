@@ -33,6 +33,7 @@ export const genero = {
       ],
       sources: 'Fuentes: <a href="https://ecofeminita.com" target="_blank" rel="noopener">Ecofeminita.com</a>, <a href="https://latfem.org" target="_blank" rel="noopener">Latfem.org</a>, Observatorio de Igualdad de Género de América Latina y el Caribe.',
     },
+    galeria: { title: 'Imágenes', pending: 'Foto pendiente', n: 3 },
     donar: {
       title: ['Tu aporte construye', 'comunidad'],
       lead: 'Un proyecto colectivo, un futuro compartido.',
@@ -74,6 +75,7 @@ export const genero = {
       ],
       sources: 'Sources: <a href="https://ecofeminita.com" target="_blank" rel="noopener">Ecofeminita.com</a>, <a href="https://latfem.org" target="_blank" rel="noopener">Latfem.org</a>, Gender Equality Observatory for Latin America and the Caribbean.',
     },
+    galeria: { title: 'Images', pending: 'Photo pending', n: 3 },
     donar: {
       title: ['Your support builds', 'community'],
       lead: 'A collective project, a shared future.',

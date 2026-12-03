@@ -5,15 +5,24 @@
 .d2-tab{font-family:var(--font);border:none;background:none;cursor:pointer;padding:.85rem .5rem;border-radius:4px;font-size:.95rem;font-weight:800;color:rgba(36,37,46,.75);line-height:1.25}
 .d2-tab small{display:block;font-size:.7rem;font-weight:600;margin-top:.2rem;color:rgba(36,37,46,.72)}
 .d2-tab[aria-selected="true"]{background:#fff;color:var(--azul);box-shadow:0 2px 10px rgba(36,37,46,.12)}
-.d2-freq{display:grid;grid-template-columns:1fr 1fr;border:2px solid var(--azul);border-radius:6px;overflow:hidden;margin-bottom:1rem}
-.d2-freq button{font-family:var(--font);border:none;background:#fff;color:var(--azul);font-weight:800;font-size:.95rem;padding:.8rem;cursor:pointer}
-.d2-freq button[aria-checked="true"]{background:var(--azul);color:#fff}
-.d2-hint{font-size:.85rem;color:rgba(36,37,46,.78);text-align:center;margin-bottom:.8rem}
-.d2-amount-grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:1rem}
-.d2-amount{font-family:var(--font);border:2px solid rgba(36,37,46,.18);background:#fff;border-radius:6px;padding:1rem .5rem;font-size:1.3rem;font-weight:800;letter-spacing:-.02em;color:var(--azul);cursor:pointer;transition:border-color .15s,background .15s}
-.d2-amount small{font-size:.8rem;font-weight:700;margin-left:.15rem;color:rgba(36,37,46,.72)}
-.d2-amount:hover{border-color:var(--azul)}
-.d2-amount[aria-checked="true"]{border-color:var(--rojo);background:#fdeee9}
+/* Mercado Pago con la estética del formulario de Donorbox (doc 01/12): recuadro con borde fino,
+   barra roja con el título, selector chico centrado, montos con borde redondeado y botón oscuro.
+   El título va en negrita a 1.2rem: blanco sobre --rojo cumple AA para texto grande (3.1:1). */
+.mp-box{border:1px solid rgba(36,37,46,.14);background:#fff}
+.mp-head{background:var(--rojo);color:#fff;font-size:1.2rem;font-weight:700;padding:1.35rem 1.75rem;line-height:1.2}
+.mp-body{padding:1.6rem 2.35rem 2rem}
+.d2-freq{display:flex;justify-content:center;margin-bottom:1rem}
+.d2-freq button{font-family:var(--font);border:1px solid rgba(36,37,46,.22);background:#fff;color:var(--azul);font-weight:500;font-size:.85rem;padding:.7rem .75rem;cursor:pointer;min-width:5.5rem}
+.d2-freq button:first-child{border-radius:6px 0 0 6px;border-right:none}
+.d2-freq button:last-child{border-radius:0 6px 6px 0;border-left:none}
+.d2-freq button[aria-checked="true"]{border:2px solid var(--rojo);color:#b03d27;border-radius:6px;font-weight:600}
+.d2-hint{font-size:.82rem;color:rgba(36,37,46,.78);text-align:center;margin-bottom:1rem}
+.d2-amount-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin-bottom:1.4rem}
+.d2-amount{font-family:var(--font);border:1px solid rgba(36,37,46,.25);background:#fff;border-radius:6px;padding:1rem .5rem;font-size:1.15rem;font-weight:500;color:var(--azul);cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.d2-amount small{font-size:.8rem;font-weight:500;margin-left:.15rem;color:rgba(36,37,46,.72)}
+.d2-amount:hover{border-color:rgba(36,37,46,.5)}
+.d2-amount[aria-checked="true"]{border:2px solid var(--rojo);color:#b03d27;box-shadow:0 0 0 3px rgba(237,105,75,.15);padding:calc(1rem - 1px) .5rem}
+.d2-amount[aria-checked="true"] small{color:#b03d27}
 .d2-amount--other{grid-column:1/-1;font-size:1rem}
 .d2-note{font-size:.82rem;line-height:1.5;color:rgba(36,37,46,.75);text-align:center;margin-top:.9rem}
 #d2-db dbox-widget{display:block;width:100%;min-height:420px}
@@ -25,8 +34,8 @@
 #d2-db dbox-widget{max-width:425px;margin-left:auto;margin-right:auto}
 #d2-mp,.d2-tabs{max-width:425px;margin-left:auto;margin-right:auto}
 
-@media(max-width:640px){.d2-card{padding:1rem}.d2-tab{font-size:.85rem}}
-.d2-go{display:flex;align-items:center;justify-content:center;width:100%;background:var(--azul);color:#fff;font-weight:800;font-size:1rem;padding:1rem 1.5rem;border-radius:3px;text-decoration:none;text-align:center;transition:background .2s}
+@media(max-width:640px){.d2-card{padding:1rem}.d2-tab{font-size:.85rem}.mp-body{padding:1.4rem 1.25rem 1.6rem}.mp-head{padding:1.2rem 1.25rem}}
+.d2-go{display:flex;align-items:center;justify-content:center;width:100%;background:var(--azul);color:#fff;font-weight:600;font-size:1rem;padding:1.05rem 1.25rem;border-radius:6px;text-decoration:none;text-align:center;transition:background .2s}
 .d2-go:hover{background:#15161c}
 
 /* Pantallas de hasta 340 px (ej.: 320): el mínimo de Donorbox (320 px) ocupa todo el ancho, así que la
@@ -34,5 +43,5 @@
 @media(max-width:340px){
   .d2-card{padding:1rem 0;border-radius:0}
   .d2-tabs{margin-left:.5rem;margin-right:.5rem}
-  #d2-mp{padding:0 .75rem}
+  #d2-mp{padding:0 .5rem}
 }

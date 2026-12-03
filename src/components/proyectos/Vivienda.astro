@@ -84,7 +84,7 @@ const detIcons = [
   <div class="detalles-inner">
     <div class="reveal">
       <p class="section-eyebrow">{c.detalles.eyebrow}</p>
-      <h2 class="section-title">{c.detalles.title}</h2>
+      <h2 class="section-title">{c.detalles.title[0]}<br>{c.detalles.title[1]}</h2>
     </div>
     <div class="detalles-grid reveal">
       {c.detalles.items.map(([h, p], i) => (
