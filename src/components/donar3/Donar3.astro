@@ -85,7 +85,7 @@ const bf = c.balance;
     {d2.faq.items.map(([q, a], i) => (
       <details class="d3-faq" open={i === 0}>
         <summary>{q}</summary>
-        <p>{a}</p>
+        <p>{a}{i === d2.faq.items.length - 1 && <> <a href={localePath(lang, '/comunidad')}>{d2.faq.more}</a></>}</p>
       </details>
     ))}
     <a href="#aporte" class="d3-back">{lang === 'es' ? '↑ Volver al formulario' : '↑ Back to the form'}</a>

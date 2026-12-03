@@ -84,7 +84,7 @@ const check = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" strok
     {c.faq.items.map(([q, a], i) => (
       <details open={i === 0}>
         <summary>{q}</summary>
-        <p>{i === c.faq.items.length - 1 ? <>{a} <a href={L('/comunidad')}>{lang === 'es' ? 'Ver Comunidad' : 'Visit Community'}</a></> : a}</p>
+        <p>{i === c.faq.items.length - 1 ? <>{a} <a href={L('/comunidad')}>{c.faq.more}</a></> : a}</p>
       </details>
     ))}
   </div>

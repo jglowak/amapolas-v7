@@ -1,6 +1,7 @@
 ---
-// Formulario de donación de una columna: pestañas Mercado Pago (frecuencia + montos en ARS, un
-// link por monto en site.donate.mercadoPagoAmounts) y Donorbox (formulario embebido).
+// Formulario de donación de una columna: pestañas Mercado Pago (frecuencia + montos en USD que se
+// debitan en pesos, un link por monto en site.donate.mercadoPagoAmounts) y Donorbox (formulario
+// embebido). Doc 01/12: el panel de Mercado Pago copia la estética del formulario de Donorbox.
 // La pestaña inicial se elige por país (/api/pais en worker/index.js): Argentina → Mercado Pago.
 // El script de Donorbox se carga solo al abrir (o apuntar) su pestaña; si se abre sola, al acercarse.
 // Usado en /donar, /donar2 y en el cuadro de donación de la home y Comunidad. Una sola instancia por página (ids fijos).
@@ -13,9 +14,9 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const f = donar2[lang].form;
 const mp = site.donate.mercadoPagoAmounts;
-const fmt = (n: number) => (lang === 'es' ? `$${n.toLocaleString('es-AR')}` : `ARS ${n.toLocaleString('en-US')}`);
-const opts = (list: readonly { ars: number; url: string; featured?: boolean }[], monthly: boolean) =>
-  list.map((o) => ({ label: fmt(o.ars), url: o.url || site.donate.mercadoPago, featured: !!o.featured, cta: f.cta(fmt(o.ars), monthly) }));
+const fmt = (n: number) => `USD ${n.toLocaleString(lang === 'es' ? 'es-AR' : 'en-US')}`;
+const opts = (list: readonly { usd: number; url: string; featured?: boolean }[], monthly: boolean) =>
+  list.map((o) => ({ label: fmt(o.usd), url: o.url || site.donate.mercadoPago, featured: !!o.featured, cta: f.cta(fmt(o.usd), monthly) }));
 const once = opts(mp.once, false);
 const monthly = opts(mp.monthly, true);
 const otherOnce = mp.otherOnce || site.donate.mercadoPago;
@@ -29,6 +30,9 @@ const otherMonthly = mp.otherMonthly || site.donate.mercadoPago;
 
   <!-- MERCADO PAGO: frecuencia + montos (cada monto tiene su link, ver site.donate.mercadoPagoAmounts) -->
   <div class="d2-panel" id="d2-mp" role="tabpanel" aria-labelledby="d2-tab-mp">
+   <div class="mp-box">
+    <p class="mp-head">{f.head}</p>
+    <div class="mp-body">
     <div class="d2-freq" role="radiogroup" aria-label={lang === 'es' ? 'Frecuencia' : 'Frequency'}>
       <button type="button" role="radio" aria-checked="true" data-freq="once">{f.freq.once}</button>
       <button type="button" role="radio" aria-checked="false" data-freq="monthly">{f.freq.monthly}</button>
@@ -47,6 +51,8 @@ const otherMonthly = mp.otherMonthly || site.donate.mercadoPago;
       </div>
     ))}
     <a class="d2-go" id="d2-mp-go" href={once.find((o) => o.featured)?.url ?? site.donate.mercadoPago} target="_blank" rel="noopener">{once.find((o) => o.featured)?.cta}</a>
+    </div>
+   </div>
     <p class="d2-note">{f.mpNote}</p>
   </div>
 
