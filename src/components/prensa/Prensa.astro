@@ -8,6 +8,7 @@ import { site } from '../../config/site';
 import { localePath, type Lang } from '../../i18n/ui';
 import FormScript from '../FormScript.astro';
 import PrivacyNote from '../PrivacyNote.astro';
+import PhotoMarquee from '../PhotoMarquee.astro';
 import '../../styles/pages/prensa.css';
 import '../../styles/legibilidad-interiores.css';
 import '../../styles/prensa-v7.css';
@@ -67,6 +68,8 @@ const f = c.contacto.form;
     </div>
   </div>
 </section>
+<!-- Doc 01/12: fotos en movimiento debajo de la cobertura, sin título -->
+<PhotoMarquee label={c.fotos.label} alt={c.fotos.alt} spaced={false} />
 
 <!-- CONTACTO PRENSA -->
 <section class="contacto-prensa" id="contacto-prensa">

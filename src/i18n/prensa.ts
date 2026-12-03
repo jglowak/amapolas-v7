@@ -12,6 +12,7 @@ const es = {
     description: 'Eventos, capacitaciones, financiamientos y cobertura en medios de la Cooperativa Amapolas desde 2022. Kit de prensa con gacetilla, fotos, logo y dossier, y contacto para periodistas.',
     crumb: 'Acciones y Prensa',
   },
+  fotos: { label: 'Foto pendiente', alt: 'Fotos de actividades y apariciones de Amapolas' },
   chapters: { tag: 'Acciones y Prensa', titles: ['Prensa', 'Kit de Prensa', 'Eventos y Acciones'] },
   hero: {
     home: 'Inicio', here: 'Acciones y Prensa',
@@ -20,7 +21,7 @@ const es = {
   },
   eventos: {
     eyebrow: 'Registro cronológico',
-    title: 'Acciones y eventos',
+    title: 'Lo que hicimos hasta ahora',
     years: [
       ['2022', [
         { tag: 'Hito institucional · Alto impacto', tc: 'rojo', hito: true, h: 'Obtención de la matrícula INAES N°63884', p: 'Constitución formal de la cooperativa con matrícula nacional otorgada por el Instituto Nacional de Asociativismo y Economía Social. Entrega por parte de Fernando Tarzia, autoridad regional.', links: [['Ver documento →', 'https://drive.google.com/file/d/1JSwHew096U3ihRokgTz8neNsmdoiDOuS/view']] },
@@ -102,6 +103,7 @@ const en: typeof es = {
     description: 'Events, training, funding and media coverage of the Amapolas Cooperative since 2022. Press kit with press release, photos, logo and dossier, plus contact for journalists.',
     crumb: 'Actions and Press',
   },
+  fotos: { label: 'Photo pending', alt: 'Photos of Amapolas activities and media appearances' },
   chapters: { tag: 'Actions and Press', titles: ['Press', 'Press Kit', 'Events and Actions'] },
   hero: {
     home: 'Home', here: 'Actions and Press',
@@ -110,7 +112,7 @@ const en: typeof es = {
   },
   eventos: {
     eyebrow: 'Timeline',
-    title: 'Actions and events',
+    title: 'What we have done so far',
     years: [
       ['2022', [
         { tag: 'Institutional milestone · High impact', tc: 'rojo', hito: true, h: 'INAES registration No. 63884', p: 'Formal constitution of the cooperative with national registration from the National Institute of Associations and Social Economy, delivered by regional authority Fernando Tarzia.', links: [['See document →', 'https://drive.google.com/file/d/1JSwHew096U3ihRokgTz8neNsmdoiDOuS/view']] },
