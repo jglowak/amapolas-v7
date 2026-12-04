@@ -102,7 +102,7 @@ export const cohousing = {
     cf: {
       eyebrow: 'The Amapolas model',
       title: ['Cohousing with a', 'feminist perspective'],
-      body: 'Barrio Amapolas adapts the concept to the Patagonian context, to the resources available and, above all, to the concrete needs of women and gender-diverse people.',
+      body: 'The Amapolas Neighborhood adapts the concept to the Patagonian context, to the resources available and, above all, to the concrete needs of women and gender-diverse people.',
       cards: [
         { tag: 'Guaranteed privacy', h: 'Private homes', p: 'Each member will have her own home with kitchen, bathroom and bedrooms. Privacy is not negotiable: it is the foundation of the model.' },
         { tag: 'Designed spaces', h: 'Community infrastructure', p: 'A care room, community kitchen, garden and gathering space designed as a structural part of the neighborhood, not optional extras.' },
