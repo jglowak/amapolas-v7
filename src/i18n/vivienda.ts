@@ -66,13 +66,13 @@ export const vivienda = {
   },
   en: {
     meta: {
-      title: 'Barrio Amapolas · Feminist cooperative neighborhood in Bariloche',
-      description: 'Barrio Amapolas: a cooperative housing neighborhood with a feminist perspective in Bariloche, Argentina, designed around care, sustainability and community life. A replicable model.',
-      crumb: 'Barrio Amapolas',
+      title: 'Amapolas Neighborhood · Feminist cooperative housing in Bariloche',
+      description: 'Amapolas Neighborhood: a cooperative housing neighborhood with a feminist perspective in Bariloche, Argentina, designed around care, sustainability and community life. A replicable model.',
+      crumb: 'Amapolas Neighborhood',
     },
     hero: {
-      home: 'Home', parent: 'Projects', here: 'Barrio Amapolas',
-      title: 'Barrio Amapolas',
+      home: 'Home', parent: 'Projects', here: 'Amapolas Neighborhood',
+      title: 'Amapolas Neighborhood',
       subtitle: 'A cooperative neighborhood with a feminist perspective, designed around care, sustainability and community life.',
       missing: 'Image pending: /proyectos/vivienda.jpeg',
     },
@@ -85,7 +85,7 @@ export const vivienda = {
         'The model is based on horizontal self-management: every decision is made in assembly.',
         'We also aim to become a local and regional reference in feminist, sustainable cooperative housing: a neighborhood that shows other ways of building are possible, so that our model can be carried to other territories.',
       ],
-      def: '<strong>How Amapolas applies it:</strong> Barrio Amapolas applies cohousing with a feminist perspective. Each member will have her own home, and the neighborhood will have spaces for care, production and gathering designed as infrastructure —not optional extras— from the first stage of participatory design.',
+      def: '<strong>How Amapolas applies it:</strong> the Amapolas Neighborhood applies cohousing with a feminist perspective. Each member will have her own home, and the neighborhood will have spaces for care, production and gathering designed as infrastructure —not optional extras— from the first stage of participatory design.',
       feats: [
         ['Private units', 'Each member has her own home. Privacy guaranteed as a right.'],
         ['Community spaces', 'Shared kitchen, garden, care room and gathering space.'],
@@ -96,7 +96,7 @@ export const vivienda = {
     replica: {
       eyebrow: 'From local experience to a shared proposal',
       title: ['A replicable', 'model'],
-      body: 'Barrio Amapolas proposes a cooperative housing model that can be adapted to other territorial contexts. Its experience seeks to generate transferable tools, lessons and methodologies, adjusted to the characteristics, needs and resources of each community.',
+      body: 'The Amapolas Neighborhood proposes a cooperative housing model that can be adapted to other territorial contexts. Its experience seeks to generate transferable tools, lessons and methodologies, adjusted to the characteristics, needs and resources of each community.',
       items: [
         ['Cooperative model', 'Framed within Argentina’s National Cooperatives Law No. 20337, Amapolas creates a solid model that can be replicated anywhere in the country.'],
         ['Documented methodology', 'The participatory design process is a systematized methodology that other communities can apply.'],

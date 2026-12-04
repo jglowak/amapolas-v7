@@ -88,7 +88,7 @@ export const ui = {
       interculturalidad: 'Interculturality',
       cohousing: 'Care and Cohousing',
       proyectos: 'Projects',
-      vivienda: 'Barrio Amapolas',
+      vivienda: 'Amapolas Neighborhood',
       productivos: 'Agroecological projects',
       formacion: 'Training and Workshops',
       prensa: 'Actions and Press',
