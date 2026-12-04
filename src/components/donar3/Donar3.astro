@@ -87,6 +87,13 @@ const bf = c.balance;
       <details class="d3-faq" open={i === 0}>
         <summary>{q}</summary>
         <p>{a}{i === d2.faq.items.length - 1 && <> <a href={localePath(lang, '/comunidad')}>{d2.faq.more}</a></>}</p>
+        {i === d2.faq.cancel.at && (
+          <div class="d3-faq-actions">
+            <a class="d3-faq-btn" href={site.donate.mercadoPagoSubscriptions} target="_blank" rel="noopener">{d2.faq.cancel.mp} ↗</a>
+            <a class="d3-faq-btn" href={site.donate.donorboxDonorPortal} target="_blank" rel="noopener">{d2.faq.cancel.db} ↗</a>
+          </div>
+          <p class="d3-faq-help">{d2.faq.cancel.help} <a href={localePath(lang, '/contacto')}>{d2.faq.cancel.contact}</a></p>
+        )}
       </details>
     ))}
     <a href="#aporte" class="d3-back">{lang === 'es' ? '↑ Volver al formulario' : '↑ Back to the form'}</a>

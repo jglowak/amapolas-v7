@@ -65,11 +65,12 @@ export const donar2 = {
       items: [
         ['¿A dónde va mi aporte?', 'A un fondo colectivo destinado, en esta etapa, prioritariamente a la compra del terreno donde se va a construir el barrio.'],
         ['¿Puedo donar desde fuera de Argentina?', 'Sí. Desde cualquier país podés donar en dólares con Donorbox, con tarjeta o PayPal. Desde Argentina, con Mercado Pago: el monto en dólares se debita en pesos.'],
-        ['¿Puedo aportar todos los meses?', 'Sí. En las dos opciones podés elegir un aporte mensual y cancelarlo cuando quieras: en Mercado Pago, desde la sección Suscripciones de tu cuenta; en Donorbox, desde el link para administrar tu donación que te llega por mail.'],
+        ['¿Puedo aportar todos los meses?', 'Sí. En las dos opciones podés elegir un aporte mensual y cancelarlo cuando quieras desde tu cuenta: en Mercado Pago, en la sección Suscripciones; en Donorbox, en el portal de donantes (entrás con el mail con el que donaste).'],
         ['¿Es seguro?', 'Los pagos los procesan Donorbox y Mercado Pago. Nosotras no vemos ni guardamos los datos de tu tarjeta.'],
         ['¿Hay otras formas de ayudar?', 'Sí: alianzas institucionales, sponsors y difusión.'],
       ],
       more: 'Conocé todas las opciones →',
+      cancel: { at: 2, mp: 'Cancelar en Mercado Pago', db: 'Gestionar en Donorbox', help: '¿No podés cancelarla?', contact: 'Escribinos' },
     },
     final: {
       title: 'La tierra es el primer paso. Dalo con nosotras.',
@@ -142,11 +143,12 @@ export const donar2 = {
       items: [
         ['Where does my gift go?', 'To a collective fund that, at this stage, goes primarily toward buying the land where the neighborhood will be built.'],
         ['Can I donate from outside Argentina?', 'Yes. From any country you can give in US dollars through Donorbox, by card or PayPal. From Argentina, through Mercado Pago: the amount in US dollars is charged in Argentine pesos.'],
-        ['Can I give every month?', 'Yes. Both options let you choose a monthly gift and cancel it anytime: on Mercado Pago, from the Subscriptions section of your account; on Donorbox, from the link to manage your donation that you receive by email.'],
+        ['Can I give every month?', 'Yes. Both options let you choose a monthly gift and cancel it anytime from your account: on Mercado Pago, in the Subscriptions section; on Donorbox, in the donor portal (log in with the email you donated with).'],
         ['Is it secure?', 'Payments are processed by Donorbox and Mercado Pago. We never see or store your card details.'],
         ['Are there other ways to help?', 'Yes: institutional partnerships, sponsorships and spreading the word.'],
       ],
       more: 'See all the options →',
+      cancel: { at: 2, mp: 'Cancel on Mercado Pago', db: 'Manage on Donorbox', help: 'Can’t cancel it?', contact: 'Write to us' },
     },
     final: {
       title: 'The land is the first step. Take it with us.',
