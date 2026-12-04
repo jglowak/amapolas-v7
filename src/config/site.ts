@@ -30,6 +30,10 @@ export const site = {
     // campaña de Donorbox). Para inglés: duplicar la campaña en inglés y poner su slug en `en`.
     donorboxCampaign: { es: 'ayudanos-a-comprar-el-terreno', en: 'ayudanos-a-comprar-el-terreno' },
     mercadoPago: 'https://link.mercadopago.com.ar/amapolas', // TODO: ejemplo
+    // Dónde quien dona cancela su aporte mensual (preguntas frecuentes de /donar): en Mercado Pago,
+    // la sección Suscripciones de su propia cuenta; en Donorbox, el portal de donantes.
+    mercadoPagoSubscriptions: 'https://www.mercadopago.com.ar/subscriptions',
+    donorboxDonorPortal: 'https://donorbox.org/user_session/new',
     // Montos de Mercado Pago, en dólares (se debitan en pesos al tipo de cambio de Mercado Pago).
     // Mismos montos que Donorbox (doc). Cada monto necesita su propio link de pago (único) o de
     // suscripción (mensual). TODO: links reales; mientras `url` esté vacío, el botón lleva al link

@@ -37,6 +37,11 @@
 .d3-faq[open] summary::after{content:'−'}
 .d3-faq p{margin-top:.7rem;font-size:.95rem;line-height:1.75;color:rgba(36,37,46,.8)}
 .d3-faq p a{font-weight:700;color:var(--azul);border-bottom:1.5px solid var(--rojo);white-space:nowrap}
+/* Cancelar el aporte mensual: un botón por plataforma y, si no puede, contacto */
+.d3-faq-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.d3-faq-btn{display:inline-flex;align-items:center;gap:.35rem;padding:.65rem 1.1rem;border:1.5px solid var(--azul);border-radius:3px;font-size:.88rem;font-weight:700;color:var(--azul);text-decoration:none;transition:background .2s,color .2s}
+.d3-faq-btn:hover{background:var(--azul);color:#fff}
+.d3-faq p.d3-faq-help{margin-top:.8rem;font-size:.88rem}
 .d3-back{display:inline-block;margin-top:2rem;font-size:.9rem;font-weight:700;color:var(--azul);border-bottom:1.5px solid var(--rojo);padding-bottom:2px}
 .newsletter h2.d3-otras{font-size:1.5rem;font-weight:800;letter-spacing:-.02em;max-width:360px;line-height:1.2}
 
