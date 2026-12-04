@@ -70,7 +70,8 @@ export const donar2 = {
         ['¿Hay otras formas de ayudar?', 'Sí: alianzas institucionales, sponsors y difusión.'],
       ],
       more: 'Conocé todas las opciones →',
-      cancel: { at: 2, mp: 'Cancelar en Mercado Pago', db: 'Gestionar en Donorbox', help: '¿No podés cancelarla?', contact: 'Escribinos' },
+      // Respuesta de la pregunta 3 en /donar con links discretos a cada plataforma (doc 03/12)
+      cancel: { at: 2, before: 'Sí. En las dos opciones podés elegir un aporte mensual y cancelarlo cuando quieras desde tu cuenta de ', mp: 'Mercado Pago', or: ' o de ', db: 'Donorbox', after: '. Si tenés algún problema, ', contact: 'escribinos', end: '.' },
     },
     final: {
       title: 'La tierra es el primer paso. Dalo con nosotras.',
@@ -148,7 +149,7 @@ export const donar2 = {
         ['Are there other ways to help?', 'Yes: institutional partnerships, sponsorships and spreading the word.'],
       ],
       more: 'See all the options →',
-      cancel: { at: 2, mp: 'Cancel on Mercado Pago', db: 'Manage on Donorbox', help: 'Can’t cancel it?', contact: 'Write to us' },
+      cancel: { at: 2, before: 'Yes. Both options let you choose a monthly gift and cancel it anytime from your ', mp: 'Mercado Pago', or: ' or ', db: 'Donorbox', after: ' account. If you have any trouble, ', contact: 'write to us', end: '.' },
     },
     final: {
       title: 'The land is the first step. Take it with us.',

@@ -86,13 +86,10 @@ const bf = c.balance;
     {d2.faq.items.map(([q, a], i) => (
       <details class="d3-faq" open={i === 0}>
         <summary>{q}</summary>
-        <p>{a}{i === d2.faq.items.length - 1 && <> <a href={localePath(lang, '/comunidad')}>{d2.faq.more}</a></>}</p>
-        {i === d2.faq.cancel.at && (
-          <div class="d3-faq-actions">
-            <a class="d3-faq-btn" href={site.donate.mercadoPagoSubscriptions} target="_blank" rel="noopener">{d2.faq.cancel.mp} ↗</a>
-            <a class="d3-faq-btn" href={site.donate.donorboxDonorPortal} target="_blank" rel="noopener">{d2.faq.cancel.db} ↗</a>
-          </div>
-          <p class="d3-faq-help">{d2.faq.cancel.help} <a href={localePath(lang, '/contacto')}>{d2.faq.cancel.contact}</a></p>
+        {i === d2.faq.cancel.at ? (
+          <p>{d2.faq.cancel.before}<a class="d3-faq-sub" href={site.donate.mercadoPagoSubscriptions} target="_blank" rel="noopener">{d2.faq.cancel.mp}</a>{d2.faq.cancel.or}<a class="d3-faq-sub" href={site.donate.donorboxDonorPortal} target="_blank" rel="noopener">{d2.faq.cancel.db}</a>{d2.faq.cancel.after}<a class="d3-faq-sub" href={localePath(lang, '/contacto')}>{d2.faq.cancel.contact}</a>{d2.faq.cancel.end}</p>
+        ) : (
+          <p>{a}{i === d2.faq.items.length - 1 && <> <a href={localePath(lang, '/comunidad')}>{d2.faq.more}</a></>}</p>
         )}
       </details>
     ))}
