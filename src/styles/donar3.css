@@ -9,6 +9,7 @@
 .d3-form .d2-card{border-radius:3px;box-shadow:0 18px 50px rgba(36,37,46,.22)}
 .d3-form .d2-tabs{border-radius:3px}
 .d3-form .d2-tab{border-radius:2px}
+.d3-secure{font-size:.75rem;letter-spacing:.04em;text-align:center;color:rgba(36,37,46,.75);margin-top:1.2rem}
 
 .d3-section{padding:6rem 2rem;background:var(--crema)}
 .d3-section--white{background:#fff}
