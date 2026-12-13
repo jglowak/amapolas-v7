@@ -18,6 +18,7 @@ const es = {
   api: {
     tag: 'Proyecto agroecológico', title: 'Apiario Colectivo',
     eyebrow: 'Una experiencia en territorio',
+    h2: ['Miel patagónica,', 'biodiversidad que se cultiva'],
     prose: [
       'El apiario está alojado en territorio de una comunidad mapuche, producto de una alianza en donde cada parte aporta: la comunidad, el espacio y el vínculo con el territorio; Amapolas, el trabajo, la formación y la gestión. Las abejas, mientras tanto, <strong>polinizan el bosque patagónico</strong> y contribuyen a fortalecer su biodiversidad nativa.',
       'Cada tarro de miel Amapolas es producción sin agroquímicos, con manejo agroecológico y respeto por los ciclos naturales. <strong>Una forma de producir que acompaña y protege la vida del bosque.</strong>',
@@ -30,7 +31,7 @@ const es = {
       ['Estado', 'Activo', 'estado'],
       ['Especie', 'Apis mellifera — miel artesanal patagónica'],
       ['Territorio', 'Comunidad Mapuche Tambo Báez, Bariloche'],
-      ['Financiamiento', 'Fondo Mujeres del Sur — 3 ciclos consecutivos'],
+      ['Financiamiento', 'FMS — 3 ciclos consecutivos'],
     ] as Dato[],
     galeriaTitle: 'Imágenes del apiario',
     galeria: ['Apiario Colectivo', 'Colmenas en el bosque', 'Trabajo con colmenas'],
@@ -125,6 +126,7 @@ const en: typeof es = {
   api: {
     tag: 'Agroecological project', title: 'Collective Apiary',
     eyebrow: 'An experience on the land',
+    h2: ['Patagonian honey,', 'cultivated biodiversity'],
     prose: [
       'The apiary is hosted on the land of a Mapuche community through an alliance in which each party contributes: the community provides the space and the bond with the territory; Amapolas, the work, training and management. Meanwhile, the bees <strong>pollinate the Patagonian forest</strong> and help strengthen its native biodiversity.',
       'Every jar of Amapolas honey is produced without agrochemicals, with agroecological management and respect for natural cycles. <strong>A way of producing that accompanies and protects the life of the forest.</strong>',
@@ -137,7 +139,7 @@ const en: typeof es = {
       ['Status', 'Active', 'estado'],
       ['Species', 'Apis mellifera — artisanal Patagonian honey'],
       ['Territory', 'Tambo Báez Mapuche Community, Bariloche'],
-      ['Funding', 'Fondo Mujeres del Sur — 3 consecutive cycles'],
+      ['Funding', 'FMS — 3 consecutive cycles'],
     ],
     galeriaTitle: 'Apiary images',
     galeria: ['Collective Apiary', 'Hives in the forest', 'Working with the hives'],
