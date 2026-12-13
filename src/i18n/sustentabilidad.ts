@@ -32,7 +32,7 @@ export const sustentabilidad = {
       title: ['La sustentabilidad', 'habita en los vínculos'],
       prose: [
         'Construir comunidad implica generar espacios de encuentro, cuidado y participación colectiva: huertas compartidas, fogones y decisiones en asamblea. También buscamos fortalecer redes con productores locales, universidades y organizaciones vecinas, para compartir saberes y recursos.',
-        'Nos inspira la <strong>Permacultura Social</strong>, que propone regenerar desde el cuidado de la Tierra, las personas y los vínculos, invitándonos a repensar cómo habitamos y nos organizamos.',
+        'Proponemos regenerar desde el cuidado de la Tierra, las personas y los vínculos, invitándonos a repensar cómo habitamos y nos organizamos.',
         'Desde esta mirada nacieron nuestras experiencias de apicultura, cultivo de gírgolas y producción de plantas nativas: espacios de aprendizaje colectivo y conexión con los ciclos de la naturaleza, que expresan nuestra apuesta por la cooperación y una cultura regenerativa.',
       ],
       ods: [
@@ -89,7 +89,7 @@ export const sustentabilidad = {
       title: ['Sustainability lives', 'in our bonds'],
       prose: [
         'Building community means creating spaces for gathering, care and collective participation: shared gardens, fire circles and decisions made in assembly. We also seek to strengthen networks with local producers, universities and neighboring organizations to share knowledge and resources.',
-        'We are inspired by <strong>Social Permaculture</strong>, which proposes regenerating through care for the Earth, for people and for our bonds, inviting us to rethink how we live and organize ourselves.',
+        'We propose regenerating through care for the Earth, for people and for our bonds, inviting us to rethink how we live and organize ourselves.',
         'This is where our experiences in beekeeping, oyster mushroom cultivation and native plant production were born: spaces for collective learning and connection with nature’s cycles that express our commitment to cooperation and a regenerative culture.',
       ],
       ods: [
