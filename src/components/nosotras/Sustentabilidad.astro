@@ -35,10 +35,12 @@ const L = (p: string) => localePath(lang, p);
 
 <!-- BLOQUE 1 -->
 <div class="eje-bloque bg-white">
-  <div class="eje-two-col">
-    <div class="reveal">
+  <div class="eje-two-col sust-b1">
+    <div class="b1-head reveal">
       <p class="section-eyebrow">{c.b1.eyebrow}</p>
       <h2 class="section-title">{c.b1.title[0]}<br>{c.b1.title[1]}</h2>
+    </div>
+    <div class="b1-text reveal">
       <div class="prose">
         {c.b1.prose.map((p) => <p set:html={p} />)}
       </div>

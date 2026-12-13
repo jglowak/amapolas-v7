@@ -30,3 +30,6 @@ body #plantas-nativas .estado .section-eyebrow{color:rgba(255,255,255,.68)!impor
 @media(max-width:640px){.objetivos-grid--foto{grid-template-columns:1fr}}
 /* Doc 01/12: en Plantas nativas y Hongos la columna de datos termina a la misma altura que el texto */
 @media(min-width:1101px){#plantas-nativas .resumen-inner,#hongos-comestibles .resumen-inner{align-items:end}}
+/* Doc 13/12: más espacio antes de los separadores 02 Plantas Nativas y 03 Hongos */
+body #plantas-nativas,body #hongos-comestibles{padding-top:4.5rem;background:#fff}
+@media(max-width:1100px){body #plantas-nativas,body #hongos-comestibles{padding-top:3rem}}
