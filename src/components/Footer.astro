@@ -13,13 +13,15 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const t = ui[lang].footer;
 const L = (p: string) => localePath(lang, p);
-const year = new Date().getFullYear();
+// Año del copyright: nunca menos de 2027 (pedido del doc, año de lanzamiento). El HTML trae el año
+// de la publicación y un script mínimo lo pasa al año actual si ya cambió, sin tener que republicar.
+const year = Math.max(2027, new Date().getFullYear());
 ---
 <!-- FOOTER -->
 <footer>
   <div class="footer-top">
     <div>
-      <Image src={logo} alt={ui[lang].logoAlt} height={30} densities={[1, 2]} class="foot-logo" />
+      <Image src={logo} alt={ui[lang].logoAlt} height={38} densities={[1, 2]} class="foot-logo" />
       <p class="foot-desc">{t.desc}</p>
     </div>
     <div class="foot-col">
@@ -50,7 +52,8 @@ const year = new Date().getFullYear();
   </div>
   <div class="footer-bottom">
     <div class="foot-bottom-text">
-      <p>© {year} {t.legal}</p>
+      <p>© <span id="foot-year">{year}</span> {t.legal}</p>
+      <script is:inline>(function(){var e=document.getElementById('foot-year'),y=new Date().getFullYear();if(e&&y>+e.textContent)e.textContent=y;})();</script>
       <p class="foot-legal"><a href={L('/privacidad')}>{t.privacidad}</a><span aria-hidden="true"> · </span><button type="button" data-cc-open>{t.cookies}</button></p>
     </div>
     <div class="foot-social">
