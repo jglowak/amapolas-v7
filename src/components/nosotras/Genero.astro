@@ -70,10 +70,9 @@ const L = (p: string) => localePath(lang, p);
   </div>
 </div>
 
-<!-- GALERÍA (doc 30/11: espacio para fotos entre los datos y el CTA) -->
+<!-- GALERÍA (doc 30/11: espacio para fotos entre los datos y el CTA; sin título) -->
 <div class="gen-galeria">
   <div class="gen-galeria-inner">
-    <h2 class="gen-galeria-title reveal">{c.galeria.title}</h2>
     <div class="gen-galeria-grid reveal">
       {Array.from({ length: c.galeria.n }, () => (
         <div class="gen-galeria-item"><span>{c.galeria.pending}</span></div>
