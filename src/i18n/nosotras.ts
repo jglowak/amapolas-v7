@@ -38,7 +38,7 @@ export const nosotras = {
       datos: [
         { v: '2022', l: 'Año de fundación' },
         { v: '#63884', l: 'Matrícula Nacional INAES · Cooperativa formalmente constituida' },
-        { v: '20+', l: 'Mujeres y disidencias involucradas' },
+        { v: '12+', l: 'Mujeres y disidencias involucradas' },
         { v: '100%', l: 'Conducción y organización cooperativa, feminista y disidente' },
       ],
       dossierLabel: 'Documentación institucional',
@@ -143,7 +143,7 @@ export const nosotras = {
       datos: [
         { v: '2022', l: 'Year founded' },
         { v: '#63884', l: 'National INAES registration · Formally constituted cooperative' },
-        { v: '20+', l: 'Women and gender-diverse people involved' },
+        { v: '12+', l: 'Women and gender-diverse people involved' },
         { v: '100%', l: 'Cooperative, feminist and gender-diverse leadership' },
       ],
       dossierLabel: 'Institutional documents',
