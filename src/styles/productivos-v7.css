@@ -21,7 +21,7 @@ body #plantas-nativas .estado .section-eyebrow{color:rgba(255,255,255,.68)!impor
 
 /* Doc 27/11 */
 /* Apicultura: sin título, el texto arranca debajo de la volanta; los datos de la derecha bajan a esa altura */
-@media(min-width:1101px){#apicultura .datos-clave{margin-top:2.05rem}}
+@media(min-width:1101px){#apicultura .datos-clave{margin-top:8.3rem}}
 /* "Más que producir miel": 4 ítems en 2×2 y una foto en el espacio libre */
 .objetivos-grid--foto{grid-template-columns:1fr 1fr 1.1fr}
 .objetivo-foto{grid-column:3;grid-row:1/span 2;background:#dcdbd4;display:flex;align-items:center;justify-content:center;min-height:260px}

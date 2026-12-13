@@ -57,6 +57,7 @@ const lbs = ['api', 'plantas', 'hongos'];
     <div class="resumen-inner">
       <div>
         <p class="section-eyebrow verde reveal">{c.api.eyebrow}</p>
+        <h3 class="section-title reveal">{c.api.h2[0]}<br>{c.api.h2[1]}</h3>
         <div class="prose reveal">
           {c.api.prose.map((p) => <p set:html={p} />)}
         </div>

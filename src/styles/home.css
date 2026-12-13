@@ -62,3 +62,5 @@
 body .quote-section{padding-top:10.5rem}
 body .quote-section::before{top:0}
 @media(max-width:1100px){body .quote-section{padding-top:6.5rem}body .quote-section::before{font-size:15rem;top:-10px}}
+/* Doc 13/12: la cita sin negrita */
+body .quote-text{font-weight:400}
