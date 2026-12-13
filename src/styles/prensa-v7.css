@@ -22,9 +22,11 @@ body .kit-contacto-email,body .kit-material-link{color:var(--rojo-claro)}
 @media(max-width:1100px){.pr-chapter{padding:2.5rem 2rem 2rem;gap:1.2rem}}
 /* Kit de prensa con más aire: tarjetas separadas y boilerplate despegado */
 .kit-header{margin-bottom:4.5rem}
-.kit-materiales-grid{gap:1rem;background:none}
+.kit-materiales-grid{gap:1.5rem;background:none}
 .kit-material{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.08);border-radius:3px;padding:2.2rem 1.9rem}
-.kit-boilerplate{margin-top:2.5rem}
+.kit-boilerplate{margin-top:4rem}
 .kit-boilerplate-text p+p{margin-top:.8rem}
-/* Doc 01/12: la tira de fotos sigue a la cobertura; menos aire abajo para que queden juntas */
-body .prensa-dest{padding-bottom:3rem}
+/* Doc 13/12: más aire entre secciones (cobertura → fotos → formulario) */
+body .prensa-dest{padding-bottom:5rem}
+body .contacto-prensa{padding-top:7rem}
+@media(max-width:1100px){body .prensa-dest{padding-bottom:3.5rem}body .contacto-prensa{padding-top:4.5rem}}
