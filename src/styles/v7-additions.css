@@ -84,3 +84,6 @@ body .footer-bottom .foot-legal{font-size:.72rem;color:rgba(255,255,255,.62)}
 
 /* Portadas internas: mismo alto en todas (pedido del cliente, dic 2026) */
 .hero#hero:not(.legal-hero){min-height:72vh}
+
+/* Home: título en 3 líneas en desktop */
+@media(min-width:901px){.hero:not([id]) .hero-body .hero-title .accent{white-space:nowrap}}
